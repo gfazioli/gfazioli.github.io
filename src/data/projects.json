@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-11-28T10:49:29.651Z",
+  "fetchedAt": "2026-11-28T17:07:02.196Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -84,7 +84,7 @@
               "retro-computing"
             ],
             "language": "MDX",
-            "pushedAt": "2026-11-27T15:40:50Z",
+            "pushedAt": "2026-11-28T16:51:59Z",
             "release": {
               "tag": "v6.0.20",
               "publishedAt": "2026-11-25T18:02:01Z",
@@ -120,11 +120,11 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T10:46:03Z",
+            "pushedAt": "2026-11-28T17:03:57Z",
             "release": {
-              "tag": "v0.78.1",
-              "publishedAt": "2026-11-28T10:45:56Z",
-              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.78.1"
+              "tag": "v0.78.2",
+              "publishedAt": "2026-11-28T17:03:49Z",
+              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.78.2"
             },
             "ogImage": "/og/findergit.webp",
             "defaultBranch": "main"
@@ -168,7 +168,7 @@
               "workbench"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-26T11:20:13Z",
+            "pushedAt": "2026-11-28T16:27:15Z",
             "release": {
               "tag": "v0.1.0",
               "publishedAt": "2026-11-26T09:55:13Z",
@@ -226,11 +226,11 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T10:43:34Z",
+            "pushedAt": "2026-11-28T16:52:37Z",
             "release": {
-              "tag": "v0.56.1",
-              "publishedAt": "2026-11-28T10:34:12Z",
-              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.56.1"
+              "tag": "v0.56.2",
+              "publishedAt": "2026-11-28T16:52:31Z",
+              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.56.2"
             },
             "ogImage": "/og/netfox.webp",
             "defaultBranch": "main"
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-11-26T12:15:52Z",
+            "pushedAt": "2026-11-28T16:56:28Z",
             "release": {
               "tag": "v1.22.0",
               "publishedAt": "2026-11-25T19:14:49Z",
@@ -1563,7 +1563,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-28T10:39:57Z",
+            "pushedAt": "2026-11-28T12:54:48Z",
             "release": {
               "tag": "v1.0.6",
               "publishedAt": "2026-11-25T19:32:04Z",
