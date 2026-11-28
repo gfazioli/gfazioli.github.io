@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-11-28T20:33:13.205Z",
+  "fetchedAt": "2026-11-28T21:56:08.914Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -84,7 +84,7 @@
               "retro-computing"
             ],
             "language": "MDX",
-            "pushedAt": "2026-11-28T17:41:48Z",
+            "pushedAt": "2026-11-28T21:52:11Z",
             "release": {
               "tag": "v6.0.20",
               "publishedAt": "2026-11-25T18:02:01Z",
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T18:59:59Z",
+            "pushedAt": "2026-11-28T21:54:22Z",
             "release": {
               "tag": "v0.78.3",
               "publishedAt": "2026-11-28T18:59:52Z",
@@ -168,11 +168,11 @@
               "workbench"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T17:45:21Z",
+            "pushedAt": "2026-11-28T21:54:12Z",
             "release": {
-              "tag": "v0.1.0",
-              "publishedAt": "2026-11-26T09:55:13Z",
-              "url": "https://github.com/gfazioli/floppeek/releases/tag/v0.1.0"
+              "tag": "v0.2.0",
+              "publishedAt": "2026-11-28T21:54:16Z",
+              "url": "https://github.com/gfazioli/floppeek/releases/tag/v0.2.0"
             },
             "ogImage": "/og/floppeek.webp",
             "defaultBranch": "main"
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T19:08:43Z",
+            "pushedAt": "2026-11-28T21:54:24Z",
             "release": {
               "tag": "v0.57.0",
               "publishedAt": "2026-11-28T19:08:36Z",
