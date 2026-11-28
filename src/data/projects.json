@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-11-28T19:11:58.699Z",
+  "fetchedAt": "2026-11-28T20:33:13.205Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -350,11 +350,11 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-11-28T19:08:54Z",
+            "pushedAt": "2026-11-28T20:31:12Z",
             "release": {
-              "tag": "v1.22.0",
-              "publishedAt": "2026-11-25T19:14:49Z",
-              "url": "https://github.com/gfazioli/manovella/releases/tag/v1.22.0"
+              "tag": "v1.26.0",
+              "publishedAt": "2026-11-28T20:27:49Z",
+              "url": "https://github.com/gfazioli/manovella/releases/tag/v1.26.0"
             },
             "ogImage": "/og/manovella.webp",
             "defaultBranch": "main"
