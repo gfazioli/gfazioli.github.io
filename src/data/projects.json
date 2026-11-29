@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-11-28T21:56:08.914Z",
+  "fetchedAt": "2026-11-29T06:21:01.033Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T21:54:22Z",
+            "pushedAt": "2026-11-28T22:42:35Z",
             "release": {
               "tag": "v0.78.3",
               "publishedAt": "2026-11-28T18:59:52Z",
@@ -153,7 +153,7 @@
             "name": "floppeek",
             "fullName": "gfazioli/floppeek",
             "url": "https://github.com/gfazioli/floppeek",
-            "stars": 1,
+            "stars": 2,
             "forks": 0,
             "topics": [
               "adf",
@@ -168,7 +168,7 @@
               "workbench"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T21:54:12Z",
+            "pushedAt": "2026-11-28T22:37:54Z",
             "release": {
               "tag": "v0.2.0",
               "publishedAt": "2026-11-28T21:54:16Z",
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-28T21:54:24Z",
+            "pushedAt": "2026-11-28T22:42:43Z",
             "release": {
               "tag": "v0.57.0",
               "publishedAt": "2026-11-28T19:08:36Z",
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-11-28T20:31:12Z",
+            "pushedAt": "2026-11-28T23:25:28Z",
             "release": {
               "tag": "v1.26.0",
               "publishedAt": "2026-11-28T20:27:49Z",
