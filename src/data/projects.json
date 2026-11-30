@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-11-29T18:55:18.794Z",
+  "fetchedAt": "2026-11-30T06:31:11.736Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -84,7 +84,7 @@
               "retro-computing"
             ],
             "language": "MDX",
-            "pushedAt": "2026-11-29T17:01:49Z",
+            "pushedAt": "2026-11-29T21:27:10Z",
             "release": {
               "tag": "v6.0.20",
               "publishedAt": "2026-11-25T18:02:01Z",
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-29T16:59:15Z",
+            "pushedAt": "2026-11-29T21:25:17Z",
             "release": {
               "tag": "v0.78.3",
               "publishedAt": "2026-11-28T18:59:52Z",
@@ -197,7 +197,7 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-29T16:59:24Z",
+            "pushedAt": "2026-11-29T21:45:39Z",
             "release": {
               "tag": "v0.70.0",
               "publishedAt": "2026-11-27T18:34:50Z",
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-29T16:59:20Z",
+            "pushedAt": "2026-11-29T21:26:54Z",
             "release": {
               "tag": "v0.57.0",
               "publishedAt": "2026-11-28T19:08:36Z",
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-11-29T18:42:03Z",
+            "pushedAt": "2026-11-29T19:16:01Z",
             "release": {
               "tag": "v1.26.2",
               "publishedAt": "2026-11-29T15:08:13Z",
@@ -1563,7 +1563,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-29T16:56:44Z",
+            "pushedAt": "2026-11-29T21:26:47Z",
             "release": {
               "tag": "v1.0.6",
               "publishedAt": "2026-11-25T19:32:04Z",
