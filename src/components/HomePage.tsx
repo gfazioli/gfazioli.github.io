@@ -89,9 +89,9 @@ function RaycastNote({ lang }: { lang: Lang }) {
     </Anchor>
   );
   return lang === "it" ? (
-    <>Non hai ancora Raycast? {link("Scaricalo da qui")}. I link a raycast.com in questa sezione sono link affiliati.</>
+    <>Non hai ancora Raycast? {link("Scaricalo da qui")}: 10% di sconto sul Pro. I link a raycast.com in questa sezione sono link affiliati.</>
   ) : (
-    <>New to Raycast? {link("Get it here")}. The raycast.com links in this section are affiliate links.</>
+    <>New to Raycast? {link("Get it here")}: 10% off Pro. The raycast.com links in this section are affiliate links.</>
   );
 }
 
