@@ -3,6 +3,7 @@
 import { Badge, Group, Kbd, Modal, Text, TextInput, UnstyledButton } from "@mantine/core";
 import { IconArrowUpRight, IconSearch } from "@tabler/icons-react";
 import { useEffect, useId, useMemo, useRef, useState, type CSSProperties } from "react";
+import { withRaycastReferral } from "@/lib/raycast";
 
 /** Fired on `window` by anything that wants the spotlight open (header, dock). */
 export const OPEN_SPOTLIGHT_EVENT = "undolog:spotlight";
@@ -174,7 +175,7 @@ export function ProjectSpotlight({ items, labels }: ProjectSpotlightProps) {
               <UnstyledButton
                 key={r.url}
                 component="a"
-                href={r.url}
+                href={withRaycastReferral(r.url)}
                 target="_blank"
                 rel="noreferrer"
                 role="option"

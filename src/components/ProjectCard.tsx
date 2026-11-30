@@ -14,6 +14,7 @@ import {
   IconStar,
 } from "@tabler/icons-react";
 import type { ProjectEntry } from "@/lib/projects";
+import { withRaycastReferral } from "@/lib/raycast";
 
 interface ProjectCardProps {
   project: ProjectEntry;
@@ -39,7 +40,7 @@ export function ProjectCard({ project, icon, coverFallback }: ProjectCardProps) 
           project site (`url`); the GitHub icon below sits above it with
           its own z-index so it stays independently clickable. */}
       <a
-        href={project.url}
+        href={withRaycastReferral(project.url)}
         target="_blank"
         rel="noreferrer"
         aria-label={project.displayName}
@@ -158,7 +159,7 @@ export function ProjectCard({ project, icon, coverFallback }: ProjectCardProps) 
           </Group>
           <Group gap="xs" className="relative z-[2]">
             <Anchor
-              href={project.url}
+              href={withRaycastReferral(project.url)}
               target="_blank"
               rel="noreferrer"
               c="orange"
