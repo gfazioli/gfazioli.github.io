@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-11-30T11:29:51.458Z",
+  "fetchedAt": "2026-11-30T12:59:50.467Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-30T11:26:02Z",
+            "pushedAt": "2026-11-30T12:56:42Z",
             "release": {
               "tag": "v0.58.0",
               "publishedAt": "2026-11-30T11:21:19Z",
@@ -1305,7 +1305,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-25T17:13:14Z",
+            "pushedAt": "2026-11-30T11:56:42Z",
             "release": {
               "tag": "4.0.22",
               "publishedAt": "2026-11-23T10:16:33Z",
@@ -1430,7 +1430,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-23T13:30:08Z",
+            "pushedAt": "2026-11-30T12:05:09Z",
             "release": {
               "tag": "v4.0.1",
               "publishedAt": "2026-06-02T07:37:12Z",
@@ -1465,11 +1465,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-23T13:38:36Z",
+            "pushedAt": "2026-11-30T12:56:30Z",
             "release": {
-              "tag": "v4.0.1",
-              "publishedAt": "2026-06-02T07:37:13Z",
-              "url": "https://github.com/gfazioli/react-amiga-guru-meditation/releases/tag/v4.0.1"
+              "tag": "v4.0.2",
+              "publishedAt": "2026-11-30T12:57:57Z",
+              "url": "https://github.com/gfazioli/react-amiga-guru-meditation/releases/tag/v4.0.2"
             },
             "ogImage": "/og/react-amiga-guru-meditation.webp",
             "defaultBranch": "main"
@@ -1492,13 +1492,17 @@
               "card",
               "css-modules",
               "flip",
+              "flip-card",
               "react",
               "react-component",
+              "react18",
+              "react19",
+              "reactjs",
               "transition",
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-23T13:36:04Z",
+            "pushedAt": "2026-11-30T12:05:16Z",
             "release": {
               "tag": "v1.0.1",
               "publishedAt": "2026-06-02T07:37:13Z",
@@ -1519,9 +1523,26 @@
             "url": "https://github.com/gfazioli/react-tilt",
             "stars": 2,
             "forks": 0,
-            "topics": [],
+            "topics": [
+              "3d",
+              "animation",
+              "card",
+              "css-modules",
+              "glare",
+              "gyroscope",
+              "hover",
+              "parallax",
+              "react",
+              "react-component",
+              "react18",
+              "react19",
+              "reactjs",
+              "spring",
+              "tilt",
+              "typescript"
+            ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-23T13:33:14Z",
+            "pushedAt": "2026-11-30T12:05:22Z",
             "release": {
               "tag": "v1.0.1",
               "publishedAt": "2026-06-02T07:37:14Z",
