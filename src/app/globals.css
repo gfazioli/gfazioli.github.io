@@ -519,6 +519,15 @@ body[data-crt="on"]::before {
 /* ── Shelves ────────────────────────────────────────────────────────── */
 .shelf {
   position: relative;
+  /* The controls' negative margin collapses through and pulls the whole shelf
+   * up over the header's last line: only the track and the arrows take clicks,
+   * so a link on that line (the Raycast note) stays clickable. */
+  pointer-events: none;
+}
+
+.shelf__track,
+.shelf__controls > * {
+  pointer-events: auto;
 }
 
 .shelf__controls {
