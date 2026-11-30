@@ -1,4 +1,4 @@
-import { Badge, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { Anchor, Badge, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconBookmark } from "@tabler/icons-react";
 import type { CSSProperties, ReactNode } from "react";
 import { Hero } from "./Hero";
@@ -14,6 +14,7 @@ import { StudioLight } from "./StudioLight";
 import { TechLinkCard } from "./TechLinkCard";
 import type { Dictionary, Lang } from "@/lib/i18n/dictionaries";
 import { projects, type ProjectSection } from "@/lib/projects";
+import { RAYCAST_AFFILIATE_URL } from "@/lib/raycast";
 import { LINKS_ACCENT, SECTION_ACCENTS, SECTION_LABELS } from "@/lib/sections";
 import { PROJECT_ICONS } from "@/data/project-icons";
 
@@ -80,6 +81,20 @@ const SECTION_META: Record<ProjectSection["id"], { kicker: Localized; lead: Loca
   },
 };
 
+/** Under the Raycast section: where to get Raycast, and that its links are affiliate links. */
+function RaycastNote({ lang }: { lang: Lang }) {
+  const link = (label: string) => (
+    <Anchor href={RAYCAST_AFFILIATE_URL} target="_blank" rel="noreferrer" c="inherit" underline="always">
+      {label}
+    </Anchor>
+  );
+  return lang === "it" ? (
+    <>Non hai ancora Raycast? {link("Scaricalo da qui")}. I link a raycast.com in questa sezione sono link affiliati.</>
+  ) : (
+    <>New to Raycast? {link("Get it here")}. The raycast.com links in this section are affiliate links.</>
+  );
+}
+
 /** Sections shown as a grid; every other section is a sideways shelf. */
 const GRID_SECTIONS = new Set<ProjectSection["id"]>(["core"]);
 
@@ -95,9 +110,11 @@ interface SectionHeaderProps {
   lead?: string;
   count?: string;
   icon: ReactNode;
+  /** A small line under the lead, links allowed */
+  note?: ReactNode;
 }
 
-function SectionHeader({ index, kicker, title, lead, count, icon }: SectionHeaderProps) {
+function SectionHeader({ index, kicker, title, lead, count, icon, note }: SectionHeaderProps) {
   return (
     <Stack gap="sm" mb={36} className="reveal studio-section__header">
       <Group gap={10} align="center">
@@ -127,6 +144,11 @@ function SectionHeader({ index, kicker, title, lead, count, icon }: SectionHeade
       {lead ? (
         <Text size="lg" maw={640} className="studio-section__lead">
           {lead}
+        </Text>
+      ) : null}
+      {note ? (
+        <Text size="sm" c="dimmed" maw={640}>
+          {note}
         </Text>
       ) : null}
     </Stack>
@@ -227,6 +249,7 @@ export function HomePage({ lang, dict }: HomePageProps) {
                 lead: SECTION_META[section.id].lead[lang],
                 count: countLabel(section.projects.length, lang),
                 icon: <SectionIcon id={section.id} size={40} className="shrink-0" />,
+                note: section.id === "raycast" ? <RaycastNote lang={lang} /> : undefined,
               }}
             >
               {section.projects.map((p) => (
