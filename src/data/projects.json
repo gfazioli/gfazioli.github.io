@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-11-30T17:51:01.785Z",
+  "fetchedAt": "2026-11-30T20:06:57.696Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -84,7 +84,7 @@
               "retro-computing"
             ],
             "language": "MDX",
-            "pushedAt": "2026-11-30T17:49:24Z",
+            "pushedAt": "2026-11-30T20:00:11Z",
             "release": {
               "tag": "v6.0.20",
               "publishedAt": "2026-11-25T18:02:01Z",
@@ -838,11 +838,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-30T17:34:13Z",
+            "pushedAt": "2026-11-30T20:01:55Z",
             "release": {
-              "tag": "5.0.8",
-              "publishedAt": "2026-11-23T10:16:41Z",
-              "url": "https://github.com/gfazioli/mantine-marquee/releases/tag/5.0.8"
+              "tag": "5.0.9",
+              "publishedAt": "2026-11-30T20:01:41Z",
+              "url": "https://github.com/gfazioli/mantine-marquee/releases/tag/5.0.9"
             },
             "ogImage": "/og/mantine-marquee.webp",
             "defaultBranch": "master"
@@ -1465,11 +1465,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-30T17:28:38Z",
+            "pushedAt": "2026-11-30T20:01:08Z",
             "release": {
-              "tag": "v4.0.2",
-              "publishedAt": "2026-11-30T12:57:57Z",
-              "url": "https://github.com/gfazioli/react-amiga-guru-meditation/releases/tag/v4.0.2"
+              "tag": "v4.1.0",
+              "publishedAt": "2026-11-30T20:01:10Z",
+              "url": "https://github.com/gfazioli/react-amiga-guru-meditation/releases/tag/v4.1.0"
             },
             "ogImage": "/og/react-amiga-guru-meditation.webp",
             "defaultBranch": "main"
@@ -1584,7 +1584,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-11-30T17:28:42Z",
+            "pushedAt": "2026-11-30T19:59:54Z",
             "release": {
               "tag": "v1.0.6",
               "publishedAt": "2026-11-25T19:32:04Z",
