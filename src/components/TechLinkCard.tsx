@@ -21,6 +21,9 @@ interface ResolvedIcon {
   Icon?: ComponentType<IconProps> | ComponentType<{ size?: number; className?: string }>;
 }
 
+/** `host` is `domain` or one of its subdomains: `endsWith("medium.com")` also matched `evilmedium.com`. */
+const isHost = (host: string, domain: string) => host === domain || host.endsWith(`.${domain}`);
+
 function resolveIcon(url: string): ResolvedIcon {
   let host = "";
   try {
@@ -29,28 +32,28 @@ function resolveIcon(url: string): ResolvedIcon {
     /* noop */
   }
 
-  if (host.endsWith("undolog.com")) {
+  if (isHost(host, "undolog.com")) {
     return { type: "image", src: "/logo.png" };
   }
-  if (host.endsWith("zyvop.com")) {
+  if (isHost(host, "zyvop.com")) {
     return { type: "image", src: "/zyvop.png" };
   }
-  if (host.endsWith("dev.to")) {
+  if (isHost(host, "dev.to")) {
     return { type: "si", Icon: SiDevdotto };
   }
-  if (host.endsWith("medium.com")) {
+  if (isHost(host, "medium.com")) {
     return { type: "tabler", Icon: IconBrandMedium as ComponentType<IconProps> };
   }
-  if (host.endsWith("npmjs.com")) {
+  if (isHost(host, "npmjs.com")) {
     return { type: "tabler", Icon: IconBrandNpm as ComponentType<IconProps> };
   }
-  if (host.endsWith("substack.com")) {
+  if (isHost(host, "substack.com")) {
     return { type: "si", Icon: SiSubstack };
   }
-  if (host === "discord.gg" || host.endsWith("discord.com")) {
+  if (host === "discord.gg" || isHost(host, "discord.com")) {
     return { type: "tabler", Icon: IconBrandDiscordFilled as ComponentType<IconProps> };
   }
-  if (host.endsWith("packagist.org")) {
+  if (isHost(host, "packagist.org")) {
     return { type: "si", Icon: SiPackagist };
   }
   return { type: "tabler", Icon: IconLink as ComponentType<IconProps> };
