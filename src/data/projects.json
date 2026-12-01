@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-01T09:04:14.219Z",
+  "fetchedAt": "2026-12-01T10:11:28.739Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -226,11 +226,11 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-11-30T17:47:39Z",
+            "pushedAt": "2026-12-01T10:07:12Z",
             "release": {
-              "tag": "v0.59.1",
-              "publishedAt": "2026-11-30T17:47:29Z",
-              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.59.1"
+              "tag": "v0.60.0",
+              "publishedAt": "2026-12-01T10:07:05Z",
+              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.60.0"
             },
             "ogImage": "/og/netfox.webp",
             "defaultBranch": "main"
@@ -1465,7 +1465,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-01T08:59:41Z",
+            "pushedAt": "2026-12-01T09:04:06Z",
             "release": {
               "tag": "v4.1.1",
               "publishedAt": "2026-12-01T09:02:14Z",
