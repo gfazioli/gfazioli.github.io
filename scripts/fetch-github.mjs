@@ -371,13 +371,14 @@ async function getHomepageOgImage(homepage) {
     if (!match) return null;
     // Attribute values are HTML-escaped (e.g. `&amp;` in query strings) —
     // decode the common entities or the resulting URL 404s.
+    // `&amp;` goes last: decoded first, it turned `&amp;quot;` into `&quot;` and then into `"`.
     const decoded = match[1]
-      .replace(/&amp;/g, "&")
       .replace(/&#0?38;/g, "&")
       .replace(/&quot;/g, '"')
       .replace(/&#0?39;/g, "'")
       .replace(/&lt;/g, "<")
-      .replace(/&gt;/g, ">");
+      .replace(/&gt;/g, ">")
+      .replace(/&amp;/g, "&");
     return new URL(decoded, homepage).href;
   } catch {
     return null;
