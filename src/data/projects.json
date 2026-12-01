@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-01T15:02:24.332Z",
+  "fetchedAt": "2026-12-01T16:48:45.578Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -33,11 +33,11 @@
               "wp-bones"
             ],
             "language": "PHP",
-            "pushedAt": "2026-12-01T14:19:44Z",
+            "pushedAt": "2026-12-01T16:23:41Z",
             "release": {
-              "tag": "v3.4.1",
-              "publishedAt": "2026-11-26T12:54:46Z",
-              "url": "https://github.com/wpbones/WPBones/releases/tag/v3.4.1"
+              "tag": "v3.5.0",
+              "publishedAt": "2026-12-01T16:24:12Z",
+              "url": "https://github.com/wpbones/WPBones/releases/tag/v3.5.0"
             },
             "ogImage": "/og/wpbones-framework.webp",
             "defaultBranch": "master"
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-01T14:35:05Z",
+            "pushedAt": "2026-12-01T15:06:43Z",
             "release": {
               "tag": "v0.78.4",
               "publishedAt": "2026-11-30T13:54:18Z",
@@ -318,11 +318,11 @@
               "svg"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-01T14:22:13Z",
+            "pushedAt": "2026-12-01T16:09:10Z",
             "release": {
-              "tag": "v0.9.0",
-              "publishedAt": "2026-11-27T12:09:00Z",
-              "url": "https://github.com/gfazioli/glancecard/releases/tag/v0.9.0"
+              "tag": "v0.9.1",
+              "publishedAt": "2026-12-01T16:09:19Z",
+              "url": "https://github.com/gfazioli/glancecard/releases/tag/v0.9.1"
             },
             "ogImage": "/og/glancecard.webp",
             "defaultBranch": "main"
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-01T15:00:30Z",
+            "pushedAt": "2026-12-01T15:17:16Z",
             "release": {
               "tag": "v1.27.0",
               "publishedAt": "2026-12-01T15:00:31Z",
@@ -1190,11 +1190,11 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-01T14:32:41Z",
+            "pushedAt": "2026-12-01T15:48:27Z",
             "release": {
-              "tag": "2.2.21",
-              "publishedAt": "2026-12-01T14:14:05Z",
-              "url": "https://github.com/gfazioli/mantine-scene/releases/tag/2.2.21"
+              "tag": "2.2.22",
+              "publishedAt": "2026-12-01T15:48:16Z",
+              "url": "https://github.com/gfazioli/mantine-scene/releases/tag/2.2.22"
             },
             "ogImage": "/og/mantine-scene.webp",
             "defaultBranch": "master"
@@ -1248,7 +1248,7 @@
             "name": "mantine-split-pane",
             "fullName": "gfazioli/mantine-split-pane",
             "url": "https://github.com/gfazioli/mantine-split-pane",
-            "stars": 78,
+            "stars": 77,
             "forks": 6,
             "topics": [
               "component",
@@ -1430,7 +1430,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-01T14:00:57Z",
+            "pushedAt": "2026-12-01T15:07:16Z",
             "release": {
               "tag": "v4.0.1",
               "publishedAt": "2026-06-02T07:37:12Z",
@@ -1465,7 +1465,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-01T14:00:40Z",
+            "pushedAt": "2026-12-01T15:06:20Z",
             "release": {
               "tag": "v4.1.1",
               "publishedAt": "2026-12-01T09:02:14Z",
@@ -1502,7 +1502,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-01T14:00:52Z",
+            "pushedAt": "2026-12-01T15:06:33Z",
             "release": {
               "tag": "v1.0.1",
               "publishedAt": "2026-06-02T07:37:13Z",
@@ -1542,7 +1542,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-01T14:00:47Z",
+            "pushedAt": "2026-12-01T15:06:27Z",
             "release": {
               "tag": "v1.0.1",
               "publishedAt": "2026-06-02T07:37:14Z",
