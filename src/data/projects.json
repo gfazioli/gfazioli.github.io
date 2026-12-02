@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-01T18:08:37.887Z",
+  "fetchedAt": "2026-12-02T06:28:00.539Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -153,7 +153,7 @@
             "name": "floppeek",
             "fullName": "gfazioli/floppeek",
             "url": "https://github.com/gfazioli/floppeek",
-            "stars": 4,
+            "stars": 5,
             "forks": 0,
             "topics": [
               "adf",
@@ -197,7 +197,7 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-01T18:05:13Z",
+            "pushedAt": "2026-12-01T18:43:22Z",
             "release": {
               "tag": "v0.71.0",
               "publishedAt": "2026-12-01T18:05:06Z",
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-01T18:03:15Z",
+            "pushedAt": "2026-12-01T22:00:34Z",
             "release": {
               "tag": "v1.27.0",
               "publishedAt": "2026-12-01T15:00:31Z",
