@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-02T13:26:03.493Z",
+  "fetchedAt": "2026-12-03T06:28:51.530Z",
   "sectionCount": 9,
   "projectCount": 65,
   "sections": [
@@ -337,7 +337,7 @@
             "name": "manovella",
             "fullName": "gfazioli/manovella",
             "url": "https://github.com/gfazioli/manovella",
-            "stars": 3,
+            "stars": 4,
             "forks": 0,
             "topics": [
               "claude-code",
@@ -504,7 +504,7 @@
             "name": "mantine-clock",
             "fullName": "gfazioli/mantine-clock",
             "url": "https://github.com/gfazioli/mantine-clock",
-            "stars": 12,
+            "stars": 13,
             "forks": 0,
             "topics": [
               "analog",
