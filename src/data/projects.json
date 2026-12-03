@@ -1,8 +1,8 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-03T06:28:51.530Z",
+  "fetchedAt": "2026-12-03T09:31:31.300Z",
   "sectionCount": 9,
-  "projectCount": 65,
+  "projectCount": 67,
   "sections": [
     {
       "id": "core",
@@ -181,7 +181,7 @@
         {
           "displayName": "Lancetta",
           "url": "https://lancetta.app",
-          "description": "A native macOS menu-bar monitor for Codex and Claude Code. Both quota windows per agent, a pace line saying where each one lands at your current rate, and every reading carrying its own age — and reading a quota spends no tokens. It also reaps the orphaned agent processes nothing else does, and sits under the notch on a MacBook Pro. SwiftUI, free, universal binary, signed and notarised.",
+          "description": "A native macOS menu-bar monitor for Codex and Claude Code. Both quota windows per agent, a pace line saying where each one lands at your current rate, and every reading carrying its own age — and reading a quota spends no tokens. It also reaps the orphaned agent processes nothing else does, and sits under the notch on a MacBook Pro. SwiftUI, free, universal binary, signed and notarised. Also in Raycast, with its own extension.",
           "external": false,
           "githubRepo": {
             "name": "lancetta-website",
@@ -197,7 +197,7 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-02T13:23:26Z",
+            "pushedAt": "2026-12-03T09:30:26Z",
             "release": {
               "tag": "v0.72.0",
               "publishedAt": "2026-12-02T13:23:19Z",
@@ -295,7 +295,7 @@
         {
           "displayName": "glancecard",
           "url": "https://gfazioli.github.io/glancecard/",
-          "description": "Your GitHub profile and repositories, at a glance: daily SVG cards for your READMEs. A repository dashboard laid out like FinderGit and a profile card, in nine looks with Halloween and Christmas in their season, rendered and committed by a GitHub Action in your own repository, or by its CLI. No server, no dependencies.",
+          "description": "Your GitHub profile and repositories, at a glance: daily SVG cards for your READMEs. A repository dashboard laid out like FinderGit and a profile card, in eighteen looks with Halloween and Christmas in their season, rendered and committed by a GitHub Action in your own repository, or by its CLI. No server, no dependencies. Also in Raycast, with its own extension.",
           "external": false,
           "githubRepo": {
             "name": "glancecard",
@@ -318,7 +318,7 @@
               "svg"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-01T16:09:10Z",
+            "pushedAt": "2026-12-03T09:30:18Z",
             "release": {
               "tag": "v0.9.1",
               "publishedAt": "2026-12-01T16:09:19Z",
@@ -1829,6 +1829,20 @@
           "description": "Scan and clean developer caches, build artifacts and orphaned dependencies to reclaim disk space, with Quick Clean and a Cache Status menu bar",
           "external": true,
           "ogImage": "/og/dev-cache-cleaner.webp"
+        },
+        {
+          "displayName": "Glancecard",
+          "url": "https://www.raycast.com/Undolog/glancecard",
+          "description": "Any GitHub profile or repository as a glancecard in every look, copy or save the SVG, set up the README cards and their GitHub Action, and ask Raycast AI for stats",
+          "external": true,
+          "ogImage": "/og/raycast-glancecard.webp"
+        },
+        {
+          "displayName": "Lancetta",
+          "url": "https://www.raycast.com/Undolog/lancetta",
+          "description": "With the free Lancetta app: Claude Code and Codex quota, its suggestions and charts, the agent sessions waiting on you, daily tokens and Codex processes",
+          "external": true,
+          "ogImage": "/og/raycast-lancetta.webp"
         },
         {
           "displayName": "GitHub",
