@@ -171,6 +171,17 @@ const OVERRIDES = {
     repo: "gfazioli/manovella",
     topics: ["claude-code", "claude-code-plugin", "video", "motion-design", "canvas", "webgl", "ffmpeg", "macos"],
   },
+  // Two Raycast extensions share their display name with a card of their own
+  // project (glancecard in CLI, Lancetta in macOS), and an external cover is
+  // cached under the display name: without a pin they would show the
+  // project's cover, already at /og/glancecard.webp and /og/lancetta.webp.
+  // These are the Store pages' own og:images.
+  "https://www.raycast.com/Undolog/glancecard": {
+    ogImage: "/og/raycast-glancecard.webp",
+  },
+  "https://www.raycast.com/Undolog/lancetta": {
+    ogImage: "/og/raycast-lancetta.webp",
+  },
   // A paid pack in a private repo with no public twin: it stays external. The
   // cover is its Network Fox wallpaper; the page's og:image is a title card.
   "https://netfox.app/goodies": {
