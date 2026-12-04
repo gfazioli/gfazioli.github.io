@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-04T09:59:51.583Z",
+  "fetchedAt": "2026-12-04T10:37:46.221Z",
   "sectionCount": 9,
   "projectCount": 67,
   "sections": [
@@ -84,7 +84,7 @@
               "retro-computing"
             ],
             "language": "MDX",
-            "pushedAt": "2026-12-02T07:00:43Z",
+            "pushedAt": "2026-12-04T10:14:17Z",
             "release": {
               "tag": "v6.0.21",
               "publishedAt": "2026-12-01T14:35:08Z",
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-03T22:11:06Z",
+            "pushedAt": "2026-12-04T10:15:52Z",
             "release": {
               "tag": "v0.79.0",
               "publishedAt": "2026-12-03T11:25:36Z",
@@ -197,7 +197,7 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-04T09:40:23Z",
+            "pushedAt": "2026-12-04T10:14:15Z",
             "release": {
               "tag": "v0.72.0",
               "publishedAt": "2026-12-02T13:23:19Z",
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-02T12:15:36Z",
+            "pushedAt": "2026-12-04T10:15:35Z",
             "release": {
               "tag": "v0.60.0",
               "publishedAt": "2026-12-01T10:07:05Z",
@@ -526,7 +526,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T09:55:50Z",
+            "pushedAt": "2026-12-04T10:34:40Z",
             "release": {
               "tag": "4.0.24",
               "publishedAt": "2026-12-04T09:55:36Z",
@@ -564,7 +564,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T09:55:50Z",
+            "pushedAt": "2026-12-04T10:34:57Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T09:55:35Z",
@@ -601,11 +601,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T09:59:11Z",
+            "pushedAt": "2026-12-04T10:00:32Z",
             "release": {
-              "tag": "2.1.4",
-              "publishedAt": "2026-12-01T14:16:37Z",
-              "url": "https://github.com/gfazioli/mantine-depth-select/releases/tag/2.1.4"
+              "tag": "2.1.5",
+              "publishedAt": "2026-12-04T10:00:17Z",
+              "url": "https://github.com/gfazioli/mantine-depth-select/releases/tag/2.1.5"
             },
             "ogImage": "/og/mantine-depth-select.webp",
             "defaultBranch": "master"
@@ -680,11 +680,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:06:31Z",
+            "pushedAt": "2026-12-04T10:02:12Z",
             "release": {
-              "tag": "3.7.9",
-              "publishedAt": "2026-12-01T14:19:35Z",
-              "url": "https://github.com/gfazioli/mantine-json-tree/releases/tag/3.7.9"
+              "tag": "3.7.10",
+              "publishedAt": "2026-12-04T10:01:58Z",
+              "url": "https://github.com/gfazioli/mantine-json-tree/releases/tag/3.7.10"
             },
             "ogImage": "/og/mantine-json-tree.webp",
             "defaultBranch": "master"
@@ -717,11 +717,11 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T09:59:01Z",
+            "pushedAt": "2026-12-04T10:00:21Z",
             "release": {
-              "tag": "4.0.24",
-              "publishedAt": "2026-12-01T14:08:45Z",
-              "url": "https://github.com/gfazioli/mantine-led/releases/tag/4.0.24"
+              "tag": "4.0.25",
+              "publishedAt": "2026-12-04T10:00:08Z",
+              "url": "https://github.com/gfazioli/mantine-led/releases/tag/4.0.25"
             },
             "ogImage": "/og/mantine-led.webp",
             "defaultBranch": "master"
@@ -758,11 +758,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:07:53Z",
+            "pushedAt": "2026-12-04T10:03:37Z",
             "release": {
-              "tag": "1.0.21",
-              "publishedAt": "2026-12-01T14:10:06Z",
-              "url": "https://github.com/gfazioli/mantine-lens-select/releases/tag/1.0.21"
+              "tag": "1.0.22",
+              "publishedAt": "2026-12-04T10:03:22Z",
+              "url": "https://github.com/gfazioli/mantine-lens-select/releases/tag/1.0.22"
             },
             "ogImage": "/og/mantine-lens-select.webp",
             "defaultBranch": "master"
@@ -797,11 +797,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:08:33Z",
+            "pushedAt": "2026-12-04T10:01:54Z",
             "release": {
-              "tag": "4.1.21",
-              "publishedAt": "2026-12-01T14:11:35Z",
-              "url": "https://github.com/gfazioli/mantine-list-view-table/releases/tag/4.1.21"
+              "tag": "4.1.22",
+              "publishedAt": "2026-12-04T10:01:41Z",
+              "url": "https://github.com/gfazioli/mantine-list-view-table/releases/tag/4.1.22"
             },
             "ogImage": "/og/mantine-list-view-table.webp",
             "defaultBranch": "master"
@@ -838,11 +838,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:09:09Z",
+            "pushedAt": "2026-12-04T10:05:04Z",
             "release": {
-              "tag": "5.0.10",
-              "publishedAt": "2026-12-01T14:12:54Z",
-              "url": "https://github.com/gfazioli/mantine-marquee/releases/tag/5.0.10"
+              "tag": "5.0.11",
+              "publishedAt": "2026-12-04T10:04:51Z",
+              "url": "https://github.com/gfazioli/mantine-marquee/releases/tag/5.0.11"
             },
             "ogImage": "/og/mantine-marquee.webp",
             "defaultBranch": "master"
@@ -877,11 +877,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:09:46Z",
+            "pushedAt": "2026-12-04T10:03:22Z",
             "release": {
-              "tag": "2.0.22",
-              "publishedAt": "2026-12-01T14:14:13Z",
-              "url": "https://github.com/gfazioli/mantine-mask/releases/tag/2.0.22"
+              "tag": "2.0.23",
+              "publishedAt": "2026-12-04T10:03:08Z",
+              "url": "https://github.com/gfazioli/mantine-mask/releases/tag/2.0.23"
             },
             "ogImage": "/og/mantine-mask.webp",
             "defaultBranch": "master"
@@ -914,11 +914,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:10:24Z",
+            "pushedAt": "2026-12-04T10:06:39Z",
             "release": {
-              "tag": "4.1.11",
-              "publishedAt": "2026-12-01T14:15:39Z",
-              "url": "https://github.com/gfazioli/mantine-onboarding-tour/releases/tag/4.1.11"
+              "tag": "4.1.12",
+              "publishedAt": "2026-12-04T10:06:24Z",
+              "url": "https://github.com/gfazioli/mantine-onboarding-tour/releases/tag/4.1.12"
             },
             "ogImage": "/og/mantine-onboarding-tour.webp",
             "defaultBranch": "master"
@@ -950,7 +950,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T09:55:47Z",
+            "pushedAt": "2026-12-04T10:31:09Z",
             "release": {
               "tag": "4.0.22",
               "publishedAt": "2026-12-04T09:55:34Z",
@@ -987,11 +987,11 @@
               "wheel-picker"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:11:35Z",
+            "pushedAt": "2026-12-04T10:04:51Z",
             "release": {
-              "tag": "3.1.21",
-              "publishedAt": "2026-12-01T14:18:29Z",
-              "url": "https://github.com/gfazioli/mantine-picker/releases/tag/3.1.21"
+              "tag": "3.1.22",
+              "publishedAt": "2026-12-04T10:04:37Z",
+              "url": "https://github.com/gfazioli/mantine-picker/releases/tag/3.1.22"
             },
             "ogImage": "/og/mantine-picker.webp",
             "defaultBranch": "master"
@@ -1025,7 +1025,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T09:53:36Z",
+            "pushedAt": "2026-12-04T10:32:06Z",
             "release": {
               "tag": "2.2.2",
               "publishedAt": "2026-12-04T09:53:24Z",
@@ -1066,11 +1066,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:12:54Z",
+            "pushedAt": "2026-12-04T10:07:59Z",
             "release": {
-              "tag": "3.0.21",
-              "publishedAt": "2026-12-01T14:11:16Z",
-              "url": "https://github.com/gfazioli/mantine-reflection/releases/tag/3.0.21"
+              "tag": "3.0.22",
+              "publishedAt": "2026-12-04T10:07:46Z",
+              "url": "https://github.com/gfazioli/mantine-reflection/releases/tag/3.0.22"
             },
             "ogImage": "/og/mantine-reflection.webp",
             "defaultBranch": "master"
@@ -1146,11 +1146,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:14:54Z",
+            "pushedAt": "2026-12-04T10:06:44Z",
             "release": {
-              "tag": "3.0.21",
-              "publishedAt": "2026-12-01T14:15:34Z",
-              "url": "https://github.com/gfazioli/mantine-select-stepper/releases/tag/3.0.21"
+              "tag": "3.0.22",
+              "publishedAt": "2026-12-04T10:06:30Z",
+              "url": "https://github.com/gfazioli/mantine-select-stepper/releases/tag/3.0.22"
             },
             "ogImage": "/og/mantine-select-stepper.webp",
             "defaultBranch": "master"
@@ -1190,11 +1190,11 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:14:10Z",
+            "pushedAt": "2026-12-04T10:08:31Z",
             "release": {
-              "tag": "2.2.22",
-              "publishedAt": "2026-12-01T15:48:16Z",
-              "url": "https://github.com/gfazioli/mantine-scene/releases/tag/2.2.22"
+              "tag": "2.2.23",
+              "publishedAt": "2026-12-04T10:08:17Z",
+              "url": "https://github.com/gfazioli/mantine-scene/releases/tag/2.2.23"
             },
             "ogImage": "/og/mantine-scene.webp",
             "defaultBranch": "master"
@@ -1265,11 +1265,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T09:59:00Z",
+            "pushedAt": "2026-12-04T10:00:24Z",
             "release": {
-              "tag": "4.2.0",
-              "publishedAt": "2026-12-04T09:51:36Z",
-              "url": "https://github.com/gfazioli/mantine-split-pane/releases/tag/4.2.0"
+              "tag": "4.2.1",
+              "publishedAt": "2026-12-04T10:00:10Z",
+              "url": "https://github.com/gfazioli/mantine-split-pane/releases/tag/4.2.1"
             },
             "ogImage": "/og/mantine-split-pane.webp",
             "defaultBranch": "master"
@@ -1305,11 +1305,11 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:16:53Z",
+            "pushedAt": "2026-12-04T10:01:56Z",
             "release": {
-              "tag": "4.0.23",
-              "publishedAt": "2026-12-01T14:19:56Z",
-              "url": "https://github.com/gfazioli/mantine-text-animate/releases/tag/4.0.23"
+              "tag": "4.0.24",
+              "publishedAt": "2026-12-04T10:01:43Z",
+              "url": "https://github.com/gfazioli/mantine-text-animate/releases/tag/4.0.24"
             },
             "ogImage": "/og/mantine-text-animate.webp",
             "defaultBranch": "master"
@@ -1348,11 +1348,11 @@
               "video-player"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:17:31Z",
+            "pushedAt": "2026-12-04T10:03:26Z",
             "release": {
-              "tag": "1.2.14",
-              "publishedAt": "2026-12-01T14:05:50Z",
-              "url": "https://github.com/gfazioli/mantine-video/releases/tag/1.2.14"
+              "tag": "1.2.15",
+              "publishedAt": "2026-12-04T10:03:11Z",
+              "url": "https://github.com/gfazioli/mantine-video/releases/tag/1.2.15"
             },
             "ogImage": "/og/mantine-video.webp",
             "defaultBranch": "master"
@@ -1384,11 +1384,11 @@
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:18:09Z",
+            "pushedAt": "2026-12-04T10:05:00Z",
             "release": {
-              "tag": "3.4.9",
-              "publishedAt": "2026-12-01T14:21:28Z",
-              "url": "https://github.com/gfazioli/mantine-window/releases/tag/3.4.9"
+              "tag": "3.4.10",
+              "publishedAt": "2026-12-04T10:04:45Z",
+              "url": "https://github.com/gfazioli/mantine-window/releases/tag/3.4.10"
             },
             "ogImage": "/og/mantine-window.webp",
             "defaultBranch": "master"
@@ -1584,7 +1584,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T11:46:35Z",
+            "pushedAt": "2026-12-04T10:13:28Z",
             "release": {
               "tag": "v1.0.7",
               "publishedAt": "2026-12-01T14:32:27Z",
@@ -1622,7 +1622,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:19:36Z",
+            "pushedAt": "2026-12-04T10:12:16Z",
             "release": {
               "tag": "v6.0.36",
               "publishedAt": "2026-12-01T14:23:21Z",
@@ -1655,7 +1655,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-02T07:18:52Z",
+            "pushedAt": "2026-12-04T10:13:28Z",
             "release": {
               "tag": "v1.0.31",
               "publishedAt": "2026-12-01T14:32:13Z",
