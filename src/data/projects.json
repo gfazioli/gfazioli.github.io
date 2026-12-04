@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-04T10:37:46.221Z",
+  "fetchedAt": "2026-12-04T13:25:47.076Z",
   "sectionCount": 9,
   "projectCount": 67,
   "sections": [
@@ -84,11 +84,11 @@
               "retro-computing"
             ],
             "language": "MDX",
-            "pushedAt": "2026-12-04T10:14:17Z",
+            "pushedAt": "2026-12-04T12:45:54Z",
             "release": {
-              "tag": "v6.0.21",
-              "publishedAt": "2026-12-01T14:35:08Z",
-              "url": "https://github.com/gfazioli/amiga-assembly-library/releases/tag/v6.0.21"
+              "tag": "v6.0.22",
+              "publishedAt": "2026-12-04T12:45:55Z",
+              "url": "https://github.com/gfazioli/amiga-assembly-library/releases/tag/v6.0.22"
             },
             "ogImage": "/og/amiga-assembly-library.webp",
             "defaultBranch": "main"
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-04T10:15:52Z",
+            "pushedAt": "2026-12-04T12:51:02Z",
             "release": {
               "tag": "v0.79.0",
               "publishedAt": "2026-12-03T11:25:36Z",
@@ -197,7 +197,7 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-04T10:14:15Z",
+            "pushedAt": "2026-12-04T12:46:44Z",
             "release": {
               "tag": "v0.72.0",
               "publishedAt": "2026-12-02T13:23:19Z",
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-04T10:15:35Z",
+            "pushedAt": "2026-12-04T12:46:35Z",
             "release": {
               "tag": "v0.60.0",
               "publishedAt": "2026-12-01T10:07:05Z",
@@ -526,7 +526,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T10:34:40Z",
+            "pushedAt": "2026-12-04T13:23:48Z",
             "release": {
               "tag": "4.0.24",
               "publishedAt": "2026-12-04T09:55:36Z",
@@ -564,7 +564,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T10:34:57Z",
+            "pushedAt": "2026-12-04T12:05:45Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T09:55:35Z",
@@ -950,7 +950,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T10:31:09Z",
+            "pushedAt": "2026-12-04T12:06:11Z",
             "release": {
               "tag": "4.0.22",
               "publishedAt": "2026-12-04T09:55:34Z",
@@ -1025,7 +1025,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T10:32:06Z",
+            "pushedAt": "2026-12-04T12:05:52Z",
             "release": {
               "tag": "2.2.2",
               "publishedAt": "2026-12-04T09:53:24Z",
@@ -1584,11 +1584,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T10:13:28Z",
+            "pushedAt": "2026-12-04T12:45:38Z",
             "release": {
-              "tag": "v1.0.7",
-              "publishedAt": "2026-12-01T14:32:27Z",
-              "url": "https://github.com/gfazioli/next-app-mantine-docs-template/releases/tag/v1.0.7"
+              "tag": "v1.0.8",
+              "publishedAt": "2026-12-04T12:45:39Z",
+              "url": "https://github.com/gfazioli/next-app-mantine-docs-template/releases/tag/v1.0.8"
             },
             "ogImage": "/og/next-app-mantine-docs-template.webp",
             "defaultBranch": "main"
@@ -1622,11 +1622,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T10:12:16Z",
+            "pushedAt": "2026-12-04T12:44:48Z",
             "release": {
-              "tag": "v6.0.36",
-              "publishedAt": "2026-12-01T14:23:21Z",
-              "url": "https://github.com/gfazioli/next-app-nextra-template/releases/tag/v6.0.36"
+              "tag": "v6.0.37",
+              "publishedAt": "2026-12-04T12:44:49Z",
+              "url": "https://github.com/gfazioli/next-app-nextra-template/releases/tag/v6.0.37"
             },
             "ogImage": "/og/next-app-nextra-template.webp",
             "defaultBranch": "main"
@@ -1655,11 +1655,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-04T10:13:28Z",
+            "pushedAt": "2026-12-04T12:45:19Z",
             "release": {
-              "tag": "v1.0.31",
-              "publishedAt": "2026-12-01T14:32:13Z",
-              "url": "https://github.com/gfazioli/next-app-fumadocs-template/releases/tag/v1.0.31"
+              "tag": "v1.0.32",
+              "publishedAt": "2026-12-04T12:45:20Z",
+              "url": "https://github.com/gfazioli/next-app-fumadocs-template/releases/tag/v1.0.32"
             },
             "ogImage": "/og/next-app-fumadocs-template.webp",
             "defaultBranch": "main"
