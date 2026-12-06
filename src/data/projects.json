@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-06T06:20:16.726Z",
+  "fetchedAt": "2026-12-06T11:22:49.588Z",
   "sectionCount": 9,
   "projectCount": 68,
   "sections": [
@@ -318,11 +318,11 @@
               "svg"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-03T09:30:18Z",
+            "pushedAt": "2026-12-06T11:20:04Z",
             "release": {
-              "tag": "v0.9.1",
-              "publishedAt": "2026-12-01T16:09:19Z",
-              "url": "https://github.com/gfazioli/glancecard/releases/tag/v0.9.1"
+              "tag": "v0.10.0",
+              "publishedAt": "2026-12-06T11:20:05Z",
+              "url": "https://github.com/gfazioli/glancecard/releases/tag/v0.10.0"
             },
             "ogImage": "/og/glancecard.webp",
             "defaultBranch": "main"
@@ -512,13 +512,15 @@
               "clock",
               "component",
               "countdown",
+              "countdown-timer",
               "digital-clock",
               "extension",
               "hooks",
               "mantine",
               "mantine-ui",
-              "mantine-v8",
+              "mantine-v9",
               "nextjs",
+              "react",
               "react-component",
               "reactjs",
               "responsive",
@@ -526,7 +528,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T04:31:48Z",
+            "pushedAt": "2026-12-06T10:33:28Z",
             "release": {
               "tag": "4.1.0",
               "publishedAt": "2026-12-04T14:12:27Z",
