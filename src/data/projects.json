@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-06T15:45:01.195Z",
+  "fetchedAt": "2026-12-07T06:30:49.565Z",
   "sectionCount": 9,
   "projectCount": 68,
   "sections": [
@@ -337,7 +337,7 @@
             "name": "manovella",
             "fullName": "gfazioli/manovella",
             "url": "https://github.com/gfazioli/manovella",
-            "stars": 4,
+            "stars": 5,
             "forks": 0,
             "topics": [
               "claude-code",
