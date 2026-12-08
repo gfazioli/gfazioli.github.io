@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-08T06:22:11.435Z",
+  "fetchedAt": "2026-12-08T17:54:59.033Z",
   "sectionCount": 9,
   "projectCount": 68,
   "sections": [
@@ -120,11 +120,11 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-04T12:51:02Z",
+            "pushedAt": "2026-12-08T15:27:59Z",
             "release": {
-              "tag": "v0.79.0",
-              "publishedAt": "2026-12-03T11:25:36Z",
-              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.79.0"
+              "tag": "v0.80.0",
+              "publishedAt": "2026-12-08T15:27:50Z",
+              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.80.0"
             },
             "ogImage": "/og/findergit.webp",
             "defaultBranch": "main"
@@ -197,11 +197,11 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-04T15:15:09Z",
+            "pushedAt": "2026-12-08T17:51:59Z",
             "release": {
-              "tag": "v0.72.0",
-              "publishedAt": "2026-12-02T13:23:19Z",
-              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.72.0"
+              "tag": "v0.73.0",
+              "publishedAt": "2026-12-08T17:51:52Z",
+              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.73.0"
             },
             "ogImage": "/og/lancetta.webp",
             "defaultBranch": "main"
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-07T22:37:03Z",
+            "pushedAt": "2026-12-08T17:47:54Z",
             "release": {
               "tag": "v1.29.0",
               "publishedAt": "2026-12-04T09:48:55Z",
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:04:56Z",
+            "pushedAt": "2026-12-08T06:33:22Z",
             "release": {
               "tag": "3.2.3",
               "publishedAt": "2026-12-05T19:31:17Z",
@@ -485,7 +485,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:04:58Z",
+            "pushedAt": "2026-12-08T09:43:18Z",
             "release": {
               "tag": "1.0.19",
               "publishedAt": "2026-12-04T09:58:51Z",
@@ -566,7 +566,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:05:02Z",
+            "pushedAt": "2026-12-08T13:05:03Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T09:55:35Z",
@@ -682,7 +682,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:05:08Z",
+            "pushedAt": "2026-12-08T15:13:29Z",
             "release": {
               "tag": "3.7.10",
               "publishedAt": "2026-12-04T10:01:58Z",
@@ -916,7 +916,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:05:18Z",
+            "pushedAt": "2026-12-08T09:23:16Z",
             "release": {
               "tag": "4.1.12",
               "publishedAt": "2026-12-04T10:06:24Z",
@@ -1027,7 +1027,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:05:39Z",
+            "pushedAt": "2026-12-08T09:43:19Z",
             "release": {
               "tag": "2.2.2",
               "publishedAt": "2026-12-04T09:53:24Z",
@@ -1068,7 +1068,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:05:25Z",
+            "pushedAt": "2026-12-08T17:03:53Z",
             "release": {
               "tag": "3.0.22",
               "publishedAt": "2026-12-04T10:07:46Z",
@@ -1306,7 +1306,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:05:35Z",
+            "pushedAt": "2026-12-08T16:23:26Z",
             "release": {
               "tag": "4.2.1",
               "publishedAt": "2026-12-04T10:00:10Z",
@@ -1346,7 +1346,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-06T12:05:37Z",
+            "pushedAt": "2026-12-08T09:43:19Z",
             "release": {
               "tag": "4.0.24",
               "publishedAt": "2026-12-04T10:01:43Z",
@@ -1645,7 +1645,7 @@
             "fullName": "gfazioli/next-app-nextra-template",
             "url": "https://github.com/gfazioli/next-app-nextra-template",
             "stars": 38,
-            "forks": 8,
+            "forks": 7,
             "topics": [
               "mantine",
               "mantine-ui",
@@ -1683,7 +1683,7 @@
             "fullName": "gfazioli/next-app-fumadocs-template",
             "url": "https://github.com/gfazioli/next-app-fumadocs-template",
             "stars": 5,
-            "forks": 1,
+            "forks": 2,
             "topics": [
               "documentation",
               "fumadocs",
@@ -1696,7 +1696,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-05T11:38:15Z",
+            "pushedAt": "2026-12-08T13:43:27Z",
             "release": {
               "tag": "v1.0.32",
               "publishedAt": "2026-12-04T12:45:20Z",
