@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-09T06:26:16.763Z",
+  "fetchedAt": "2026-12-10T06:26:39.107Z",
   "sectionCount": 9,
   "projectCount": 68,
   "sections": [
@@ -153,7 +153,7 @@
             "name": "floppeek",
             "fullName": "gfazioli/floppeek",
             "url": "https://github.com/gfazioli/floppeek",
-            "stars": 7,
+            "stars": 8,
             "forks": 0,
             "topics": [
               "adf",
@@ -266,8 +266,8 @@
             "name": "octoscope",
             "fullName": "gfazioli/octoscope",
             "url": "https://github.com/gfazioli/octoscope",
-            "stars": 78,
-            "forks": 3,
+            "stars": 80,
+            "forks": 4,
             "topics": [
               "bubbletea",
               "cli",
@@ -301,7 +301,7 @@
             "name": "glancecard",
             "fullName": "gfazioli/glancecard",
             "url": "https://github.com/gfazioli/glancecard",
-            "stars": 7,
+            "stars": 8,
             "forks": 0,
             "topics": [
               "dashboard",
@@ -337,7 +337,7 @@
             "name": "manovella",
             "fullName": "gfazioli/manovella",
             "url": "https://github.com/gfazioli/manovella",
-            "stars": 5,
+            "stars": 6,
             "forks": 0,
             "topics": [
               "claude-code",
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-08T18:14:34Z",
+            "pushedAt": "2026-12-09T07:35:48Z",
             "release": {
               "tag": "v1.30.0",
               "publishedAt": "2026-12-08T18:06:35Z",
