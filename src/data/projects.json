@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-11T19:02:25.551Z",
+  "fetchedAt": "2026-12-12T06:23:55.224Z",
   "sectionCount": 9,
   "projectCount": 68,
   "sections": [
@@ -69,7 +69,7 @@
             "name": "amiga-assembly-library",
             "fullName": "gfazioli/amiga-assembly-library",
             "url": "https://github.com/gfazioli/amiga-assembly-library",
-            "stars": 10,
+            "stars": 11,
             "forks": 0,
             "topics": [
               "68k",
@@ -197,7 +197,7 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-11T18:59:22Z",
+            "pushedAt": "2026-12-11T20:46:13Z",
             "release": {
               "tag": "v0.74.0",
               "publishedAt": "2026-12-11T18:59:17Z",
