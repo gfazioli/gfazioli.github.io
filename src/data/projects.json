@@ -1,8 +1,8 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-13T06:23:28.169Z",
+  "fetchedAt": "2026-12-13T08:05:50.023Z",
   "sectionCount": 9,
-  "projectCount": 68,
+  "projectCount": 69,
   "sections": [
     {
       "id": "core",
@@ -1884,6 +1884,13 @@
           "description": "With the free Lancetta app: Claude Code and Codex quota, its suggestions and charts, the agent sessions waiting on you, daily tokens and Codex processes",
           "external": true,
           "ogImage": "/og/raycast-lancetta.webp"
+        },
+        {
+          "displayName": "Apple Photos",
+          "url": "https://www.raycast.com/wesbaker/apple-photos",
+          "description": "Search your library the way the Photos app does (people, places, scenes, text in pictures), filter by media type, then copy or paste any photo or video",
+          "external": true,
+          "ogImage": "/og/apple-photos.webp"
         },
         {
           "displayName": "GitHub",
