@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-13T08:05:50.023Z",
+  "fetchedAt": "2026-12-13T11:20:46.945Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -282,11 +282,11 @@
               "tui"
             ],
             "language": "Go",
-            "pushedAt": "2026-12-10T23:22:13Z",
+            "pushedAt": "2026-12-13T11:14:20Z",
             "release": {
-              "tag": "v0.42.0",
-              "publishedAt": "2026-12-07T12:57:10Z",
-              "url": "https://github.com/gfazioli/octoscope/releases/tag/v0.42.0"
+              "tag": "v0.42.1",
+              "publishedAt": "2026-12-13T11:17:39Z",
+              "url": "https://github.com/gfazioli/octoscope/releases/tag/v0.42.1"
             },
             "ogImage": "/og/octoscope.webp",
             "defaultBranch": "main"
