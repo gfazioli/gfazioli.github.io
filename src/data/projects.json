@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-14T06:35:21.539Z",
+  "fetchedAt": "2026-12-14T10:07:05.189Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -953,11 +953,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-11T14:35:24Z",
+            "pushedAt": "2026-12-14T09:59:06Z",
             "release": {
-              "tag": "4.0.22",
-              "publishedAt": "2026-12-04T09:55:34Z",
-              "url": "https://github.com/gfazioli/mantine-parallax/releases/tag/4.0.22"
+              "tag": "4.1.0",
+              "publishedAt": "2026-12-14T09:58:53Z",
+              "url": "https://github.com/gfazioli/mantine-parallax/releases/tag/4.1.0"
             },
             "ogImage": "/og/mantine-parallax.webp",
             "defaultBranch": "master"
