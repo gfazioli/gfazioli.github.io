@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-14T15:42:40.959Z",
+  "fetchedAt": "2026-12-14T21:49:16.588Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -120,11 +120,11 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-10T23:22:17Z",
+            "pushedAt": "2026-12-14T21:06:27Z",
             "release": {
-              "tag": "v0.80.0",
-              "publishedAt": "2026-12-08T15:27:50Z",
-              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.80.0"
+              "tag": "v0.81.0",
+              "publishedAt": "2026-12-14T21:06:21Z",
+              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.81.0"
             },
             "ogImage": "/og/findergit.webp",
             "defaultBranch": "main"
@@ -197,11 +197,11 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-11T20:46:13Z",
+            "pushedAt": "2026-12-14T21:46:25Z",
             "release": {
-              "tag": "v0.74.0",
-              "publishedAt": "2026-12-11T18:59:17Z",
-              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.74.0"
+              "tag": "v0.75.0",
+              "publishedAt": "2026-12-14T21:46:20Z",
+              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.75.0"
             },
             "ogImage": "/og/lancetta.webp",
             "defaultBranch": "main"
@@ -226,11 +226,11 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-10T23:22:25Z",
+            "pushedAt": "2026-12-14T20:57:28Z",
             "release": {
-              "tag": "v0.61.0",
-              "publishedAt": "2026-12-08T20:07:51Z",
-              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.61.0"
+              "tag": "v0.62.0",
+              "publishedAt": "2026-12-14T20:57:22Z",
+              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.62.0"
             },
             "ogImage": "/og/netfox.webp",
             "defaultBranch": "main"
@@ -953,7 +953,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-14T10:29:39Z",
+            "pushedAt": "2026-12-14T16:16:47Z",
             "release": {
               "tag": "4.1.0",
               "publishedAt": "2026-12-14T09:58:53Z",
@@ -1028,7 +1028,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-14T15:36:00Z",
+            "pushedAt": "2026-12-14T16:30:41Z",
             "release": {
               "tag": "2.3.0",
               "publishedAt": "2026-12-14T15:35:43Z",
@@ -1426,7 +1426,7 @@
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-11T14:36:51Z",
+            "pushedAt": "2026-12-14T20:24:35Z",
             "release": {
               "tag": "3.4.10",
               "publishedAt": "2026-12-04T10:04:45Z",
