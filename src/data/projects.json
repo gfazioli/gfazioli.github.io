@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-13T14:53:44.382Z",
+  "fetchedAt": "2026-12-14T06:35:21.539Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -1290,7 +1290,7 @@
             "name": "mantine-split-pane",
             "fullName": "gfazioli/mantine-split-pane",
             "url": "https://github.com/gfazioli/mantine-split-pane",
-            "stars": 77,
+            "stars": 78,
             "forks": 6,
             "topics": [
               "component",
