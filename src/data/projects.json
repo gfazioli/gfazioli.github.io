@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-14T10:07:05.189Z",
+  "fetchedAt": "2026-12-14T15:42:40.959Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -939,21 +939,21 @@
             "stars": 16,
             "forks": 0,
             "topics": [
-              "apple",
-              "apple-card",
-              "apple-tv",
-              "apple-tv-card",
+              "animation",
+              "branding",
               "component",
+              "extension",
               "mantine",
               "mantine-ui",
-              "mantine-v7",
-              "nextjs",
+              "mantine-v9",
               "parallax",
-              "reactjs",
+              "react",
+              "react-component",
+              "scroll",
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-14T09:59:06Z",
+            "pushedAt": "2026-12-14T10:29:39Z",
             "release": {
               "tag": "4.1.0",
               "publishedAt": "2026-12-14T09:58:53Z",
@@ -1028,11 +1028,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-11T14:36:36Z",
+            "pushedAt": "2026-12-14T15:36:00Z",
             "release": {
-              "tag": "2.2.2",
-              "publishedAt": "2026-12-04T09:53:24Z",
-              "url": "https://github.com/gfazioli/mantine-qr-code/releases/tag/2.2.2"
+              "tag": "2.3.0",
+              "publishedAt": "2026-12-14T15:35:43Z",
+              "url": "https://github.com/gfazioli/mantine-qr-code/releases/tag/2.3.0"
             },
             "ogImage": "/og/mantine-qr-code.webp",
             "defaultBranch": "master"
