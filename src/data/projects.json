@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-15T12:00:43.541Z",
+  "fetchedAt": "2026-12-15T16:16:56.090Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -318,11 +318,11 @@
               "svg"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-15T11:54:45Z",
+            "pushedAt": "2026-12-15T16:13:11Z",
             "release": {
-              "tag": "v1.1.0",
-              "publishedAt": "2026-12-15T11:54:37Z",
-              "url": "https://github.com/gfazioli/glancecard/releases/tag/v1.1.0"
+              "tag": "v1.1.1",
+              "publishedAt": "2026-12-15T16:13:01Z",
+              "url": "https://github.com/gfazioli/glancecard/releases/tag/v1.1.1"
             },
             "ogImage": "/og/glancecard.webp",
             "defaultBranch": "main"
@@ -566,7 +566,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-11T14:33:50Z",
+            "pushedAt": "2026-12-15T13:05:01Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T09:55:35Z",
@@ -682,7 +682,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-11T14:34:13Z",
+            "pushedAt": "2026-12-15T15:13:31Z",
             "release": {
               "tag": "3.7.10",
               "publishedAt": "2026-12-04T10:01:58Z",
