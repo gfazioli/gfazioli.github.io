@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-16T06:19:35.486Z",
+  "fetchedAt": "2026-12-16T21:33:19.574Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -301,7 +301,7 @@
             "name": "glancecard",
             "fullName": "gfazioli/glancecard",
             "url": "https://github.com/gfazioli/glancecard",
-            "stars": 8,
+            "stars": 9,
             "forks": 0,
             "topics": [
               "dashboard",
@@ -318,11 +318,11 @@
               "svg"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-16T00:07:34Z",
+            "pushedAt": "2026-12-16T21:25:51Z",
             "release": {
-              "tag": "v1.1.1",
-              "publishedAt": "2026-12-15T16:13:01Z",
-              "url": "https://github.com/gfazioli/glancecard/releases/tag/v1.1.1"
+              "tag": "v1.2.0",
+              "publishedAt": "2026-12-16T21:25:42Z",
+              "url": "https://github.com/gfazioli/glancecard/releases/tag/v1.2.0"
             },
             "ogImage": "/og/glancecard.webp",
             "defaultBranch": "main"
@@ -337,7 +337,7 @@
             "name": "manovella",
             "fullName": "gfazioli/manovella",
             "url": "https://github.com/gfazioli/manovella",
-            "stars": 6,
+            "stars": 7,
             "forks": 0,
             "topics": [
               "claude-code",
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-15T18:05:16Z",
+            "pushedAt": "2026-12-16T18:53:24Z",
             "release": {
               "tag": "v1.30.0",
               "publishedAt": "2026-12-08T18:06:35Z",
