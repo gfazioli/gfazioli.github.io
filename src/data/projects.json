@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-16T21:33:19.574Z",
+  "fetchedAt": "2026-12-17T06:19:36.760Z",
   "sectionCount": 9,
   "projectCount": 69,
   "sections": [
@@ -301,7 +301,7 @@
             "name": "glancecard",
             "fullName": "gfazioli/glancecard",
             "url": "https://github.com/gfazioli/glancecard",
-            "stars": 9,
+            "stars": 10,
             "forks": 0,
             "topics": [
               "dashboard",
@@ -318,7 +318,7 @@
               "svg"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-16T21:25:51Z",
+            "pushedAt": "2026-12-16T21:35:13Z",
             "release": {
               "tag": "v1.2.0",
               "publishedAt": "2026-12-16T21:25:42Z",
