@@ -1,8 +1,8 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-18T12:03:26.034Z",
+  "fetchedAt": "2026-12-18T15:18:49.594Z",
   "sectionCount": 9,
-  "projectCount": 69,
+  "projectCount": 70,
   "sections": [
     {
       "id": "core",
@@ -266,7 +266,7 @@
             "name": "octoscope",
             "fullName": "gfazioli/octoscope",
             "url": "https://github.com/gfazioli/octoscope",
-            "stars": 79,
+            "stars": 80,
             "forks": 4,
             "topics": [
               "bubbletea",
@@ -350,7 +350,7 @@
               "macos"
             ],
             "language": "JavaScript",
-            "pushedAt": "2026-12-18T12:00:24Z",
+            "pushedAt": "2026-12-18T12:18:42Z",
             "release": {
               "tag": "v1.31.0",
               "publishedAt": "2026-12-18T12:00:24Z",
@@ -399,7 +399,7 @@
               "web-audio-api"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T23:53:17Z",
+            "pushedAt": "2026-12-18T15:05:31Z",
             "release": {
               "tag": "1.1.14",
               "publishedAt": "2026-12-04T09:57:08Z",
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T06:33:19Z",
+            "pushedAt": "2026-12-18T15:07:17Z",
             "release": {
               "tag": "3.2.3",
               "publishedAt": "2026-12-05T19:31:17Z",
@@ -485,7 +485,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T09:43:12Z",
+            "pushedAt": "2026-12-18T15:07:18Z",
             "release": {
               "tag": "1.0.19",
               "publishedAt": "2026-12-04T09:58:51Z",
@@ -528,7 +528,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-13T04:31:46Z",
+            "pushedAt": "2026-12-18T15:07:19Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-06T11:30:06Z",
@@ -566,7 +566,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T13:05:01Z",
+            "pushedAt": "2026-12-18T15:08:01Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T09:55:35Z",
@@ -603,13 +603,52 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T19:33:18Z",
+            "pushedAt": "2026-12-18T15:08:02Z",
             "release": {
               "tag": "2.1.5",
               "publishedAt": "2026-12-04T10:00:17Z",
               "url": "https://github.com/gfazioli/mantine-depth-select/releases/tag/2.1.5"
             },
             "ogImage": "/og/mantine-depth-select.webp",
+            "defaultBranch": "master"
+          }
+        },
+        {
+          "displayName": "Mantine Dynamic Island",
+          "url": "https://gfazioli.github.io/mantine-dynamic-island/",
+          "description": "A pill for the header of a Mantine app, inspired by Dynamic Island: it carries whatever is running (an upload, a timer, a track, an agent), swells into a card of controls and splits off a second activity as a bubble.",
+          "external": false,
+          "githubRepo": {
+            "name": "mantine-dynamic-island",
+            "fullName": "gfazioli/mantine-dynamic-island",
+            "url": "https://github.com/gfazioli/mantine-dynamic-island",
+            "stars": 0,
+            "forks": 0,
+            "topics": [
+              "animation",
+              "component",
+              "dynamic-island",
+              "extension",
+              "live-activity",
+              "mantine",
+              "mantine-ui",
+              "mantine-v9",
+              "notifications",
+              "progress",
+              "react",
+              "react-component",
+              "spring-animation",
+              "status-indicator",
+              "typescript"
+            ],
+            "language": "TypeScript",
+            "pushedAt": "2026-12-18T15:10:12Z",
+            "release": {
+              "tag": "1.0.0",
+              "publishedAt": "2026-12-18T14:57:38Z",
+              "url": "https://github.com/gfazioli/mantine-dynamic-island/releases/tag/1.0.0"
+            },
+            "ogImage": "/og/mantine-dynamic-island.webp",
             "defaultBranch": "master"
           }
         },
@@ -640,7 +679,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-13T04:31:51Z",
+            "pushedAt": "2026-12-18T15:08:02Z",
             "release": {
               "tag": "4.0.26",
               "publishedAt": "2026-12-04T09:58:41Z",
@@ -682,7 +721,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T15:13:31Z",
+            "pushedAt": "2026-12-18T15:08:41Z",
             "release": {
               "tag": "3.7.10",
               "publishedAt": "2026-12-04T10:01:58Z",
@@ -719,7 +758,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T00:53:10Z",
+            "pushedAt": "2026-12-18T15:08:42Z",
             "release": {
               "tag": "4.0.25",
               "publishedAt": "2026-12-04T10:00:08Z",
@@ -760,7 +799,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T00:06:06Z",
+            "pushedAt": "2026-12-18T15:08:42Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T10:03:22Z",
@@ -799,7 +838,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T00:23:16Z",
+            "pushedAt": "2026-12-18T15:09:26Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-05T18:44:45Z",
@@ -840,7 +879,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T20:04:36Z",
+            "pushedAt": "2026-12-18T15:09:26Z",
             "release": {
               "tag": "5.0.12",
               "publishedAt": "2026-12-05T18:40:27Z",
@@ -879,7 +918,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T20:04:34Z",
+            "pushedAt": "2026-12-18T15:09:27Z",
             "release": {
               "tag": "2.0.23",
               "publishedAt": "2026-12-04T10:03:08Z",
@@ -917,7 +956,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T09:23:13Z",
+            "pushedAt": "2026-12-18T15:14:23Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-13T14:48:11Z",
@@ -953,7 +992,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T05:23:11Z",
+            "pushedAt": "2026-12-18T15:09:46Z",
             "release": {
               "tag": "4.1.0",
               "publishedAt": "2026-12-14T09:58:53Z",
@@ -990,7 +1029,7 @@
               "wheel-picker"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-14T22:34:29Z",
+            "pushedAt": "2026-12-18T15:10:01Z",
             "release": {
               "tag": "3.1.22",
               "publishedAt": "2026-12-04T10:04:37Z",
@@ -1028,7 +1067,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T09:43:12Z",
+            "pushedAt": "2026-12-18T15:14:38Z",
             "release": {
               "tag": "2.3.0",
               "publishedAt": "2026-12-14T15:35:43Z",
@@ -1069,7 +1108,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T17:03:49Z",
+            "pushedAt": "2026-12-18T15:10:25Z",
             "release": {
               "tag": "3.0.22",
               "publishedAt": "2026-12-04T10:07:46Z",
@@ -1106,7 +1145,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T20:23:18Z",
+            "pushedAt": "2026-12-18T15:10:21Z",
             "release": {
               "tag": "4.1.22",
               "publishedAt": "2026-12-04T09:57:08Z",
@@ -1149,7 +1188,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T00:43:12Z",
+            "pushedAt": "2026-12-18T15:11:04Z",
             "release": {
               "tag": "3.0.22",
               "publishedAt": "2026-12-04T10:06:30Z",
@@ -1193,7 +1232,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T06:14:08Z",
+            "pushedAt": "2026-12-18T15:10:35Z",
             "release": {
               "tag": "2.2.23",
               "publishedAt": "2026-12-04T10:08:17Z",
@@ -1232,7 +1271,7 @@
               "view-transitions"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-12T23:32:13Z",
+            "pushedAt": "2026-12-18T15:11:07Z",
             "release": {
               "tag": "1.0.0",
               "publishedAt": "2026-12-05T11:35:03Z",
@@ -1271,7 +1310,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-12T15:01:50Z",
+            "pushedAt": "2026-12-18T15:11:10Z",
             "release": {
               "tag": "4.1.23",
               "publishedAt": "2026-12-04T09:58:40Z",
@@ -1307,7 +1346,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T16:23:21Z",
+            "pushedAt": "2026-12-18T15:11:49Z",
             "release": {
               "tag": "4.2.1",
               "publishedAt": "2026-12-04T10:00:10Z",
@@ -1347,7 +1386,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T09:43:13Z",
+            "pushedAt": "2026-12-18T15:11:47Z",
             "release": {
               "tag": "4.0.24",
               "publishedAt": "2026-12-04T10:01:43Z",
@@ -1390,7 +1429,7 @@
               "video-player"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-15T03:43:22Z",
+            "pushedAt": "2026-12-18T15:12:25Z",
             "release": {
               "tag": "1.2.15",
               "publishedAt": "2026-12-04T10:03:11Z",
@@ -1426,7 +1465,7 @@
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-14T20:24:35Z",
+            "pushedAt": "2026-12-18T15:12:23Z",
             "release": {
               "tag": "3.4.10",
               "publishedAt": "2026-12-04T10:04:45Z",
@@ -1626,7 +1665,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-05T11:38:19Z",
+            "pushedAt": "2026-12-18T15:07:00Z",
             "release": {
               "tag": "v1.0.8",
               "publishedAt": "2026-12-04T12:45:39Z",
@@ -1664,7 +1703,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-05T11:38:22Z",
+            "pushedAt": "2026-12-18T15:07:04Z",
             "release": {
               "tag": "v6.0.37",
               "publishedAt": "2026-12-04T12:44:49Z",
@@ -1697,7 +1736,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-08T13:43:27Z",
+            "pushedAt": "2026-12-18T15:07:07Z",
             "release": {
               "tag": "v1.0.32",
               "publishedAt": "2026-12-04T12:45:20Z",
