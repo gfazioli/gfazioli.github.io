@@ -1,8 +1,8 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-20T18:57:03.676Z",
+  "fetchedAt": "2026-12-20T20:18:37.080Z",
   "sectionCount": 9,
-  "projectCount": 70,
+  "projectCount": 71,
   "sections": [
     {
       "id": "core",
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:07Z",
+            "pushedAt": "2026-12-20T18:56:36Z",
             "release": {
               "tag": "3.2.3",
               "publishedAt": "2026-12-05T19:31:17Z",
@@ -528,7 +528,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:10Z",
+            "pushedAt": "2026-12-20T18:57:14Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-06T11:30:06Z",
@@ -566,7 +566,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:12Z",
+            "pushedAt": "2026-12-20T18:57:50Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T09:55:35Z",
@@ -603,7 +603,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:15Z",
+            "pushedAt": "2026-12-20T18:58:26Z",
             "release": {
               "tag": "2.1.5",
               "publishedAt": "2026-12-04T10:00:17Z",
@@ -642,7 +642,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:17Z",
+            "pushedAt": "2026-12-20T18:59:02Z",
             "release": {
               "tag": "1.0.0",
               "publishedAt": "2026-12-18T14:57:38Z",
@@ -679,13 +679,36 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:20Z",
+            "pushedAt": "2026-12-20T18:59:38Z",
             "release": {
               "tag": "4.0.26",
               "publishedAt": "2026-12-04T09:58:41Z",
               "url": "https://github.com/gfazioli/mantine-flip/releases/tag/4.0.26"
             },
             "ogImage": "/og/mantine-flip.webp",
+            "defaultBranch": "master"
+          }
+        },
+        {
+          "displayName": "Mantine Glass",
+          "url": "https://gfazioli.github.io/mantine-glass/",
+          "description": "A Mantine surface that bends what is behind it instead of only blurring it, inspired by Apple's Liquid Glass: the page folds at the bezel with a colour fringe, in Chromium browsers and, through a copy of the scene you hand it, in Safari and Firefox too; Glass.Lens refracts a scene you pass in every engine.",
+          "external": false,
+          "githubRepo": {
+            "name": "mantine-glass",
+            "fullName": "gfazioli/mantine-glass",
+            "url": "https://github.com/gfazioli/mantine-glass",
+            "stars": 0,
+            "forks": 0,
+            "topics": [],
+            "language": "TypeScript",
+            "pushedAt": "2026-12-20T18:51:48Z",
+            "release": {
+              "tag": "1.0.0",
+              "publishedAt": "2026-12-20T18:51:33Z",
+              "url": "https://github.com/gfazioli/mantine-glass/releases/tag/1.0.0"
+            },
+            "ogImage": "/og/mantine-glass.webp",
             "defaultBranch": "master"
           }
         },
@@ -721,7 +744,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:23Z",
+            "pushedAt": "2026-12-20T19:00:15Z",
             "release": {
               "tag": "3.7.10",
               "publishedAt": "2026-12-04T10:01:58Z",
@@ -758,7 +781,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:25Z",
+            "pushedAt": "2026-12-20T19:00:51Z",
             "release": {
               "tag": "4.0.25",
               "publishedAt": "2026-12-04T10:00:08Z",
@@ -799,7 +822,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:28Z",
+            "pushedAt": "2026-12-20T19:01:27Z",
             "release": {
               "tag": "1.0.22",
               "publishedAt": "2026-12-04T10:03:22Z",
@@ -838,7 +861,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:31Z",
+            "pushedAt": "2026-12-20T19:02:05Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-05T18:44:45Z",
@@ -879,7 +902,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:33Z",
+            "pushedAt": "2026-12-20T19:02:41Z",
             "release": {
               "tag": "5.0.12",
               "publishedAt": "2026-12-05T18:40:27Z",
@@ -918,7 +941,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:36Z",
+            "pushedAt": "2026-12-20T19:03:19Z",
             "release": {
               "tag": "2.0.23",
               "publishedAt": "2026-12-04T10:03:08Z",
@@ -956,7 +979,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:39Z",
+            "pushedAt": "2026-12-20T19:04:05Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-13T14:48:11Z",
@@ -992,7 +1015,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:42Z",
+            "pushedAt": "2026-12-20T19:04:31Z",
             "release": {
               "tag": "4.1.0",
               "publishedAt": "2026-12-14T09:58:53Z",
@@ -1029,7 +1052,7 @@
               "wheel-picker"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:44Z",
+            "pushedAt": "2026-12-20T19:05:08Z",
             "release": {
               "tag": "3.1.22",
               "publishedAt": "2026-12-04T10:04:37Z",
@@ -1067,7 +1090,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:47Z",
+            "pushedAt": "2026-12-20T19:05:43Z",
             "release": {
               "tag": "2.3.0",
               "publishedAt": "2026-12-14T15:35:43Z",
@@ -1108,7 +1131,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:49Z",
+            "pushedAt": "2026-12-20T19:06:18Z",
             "release": {
               "tag": "3.0.22",
               "publishedAt": "2026-12-04T10:07:46Z",
@@ -1145,7 +1168,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:52Z",
+            "pushedAt": "2026-12-20T19:06:52Z",
             "release": {
               "tag": "4.1.22",
               "publishedAt": "2026-12-04T09:57:08Z",
@@ -1188,7 +1211,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:54:00Z",
+            "pushedAt": "2026-12-20T19:08:38Z",
             "release": {
               "tag": "3.0.22",
               "publishedAt": "2026-12-04T10:06:30Z",
@@ -1232,7 +1255,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:55Z",
+            "pushedAt": "2026-12-20T19:07:28Z",
             "release": {
               "tag": "2.2.23",
               "publishedAt": "2026-12-04T10:08:17Z",
@@ -1271,7 +1294,7 @@
               "view-transitions"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:53:57Z",
+            "pushedAt": "2026-12-20T19:08:03Z",
             "release": {
               "tag": "1.0.0",
               "publishedAt": "2026-12-05T11:35:03Z",
@@ -1310,7 +1333,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:54:03Z",
+            "pushedAt": "2026-12-20T19:09:14Z",
             "release": {
               "tag": "4.1.23",
               "publishedAt": "2026-12-04T09:58:40Z",
@@ -1346,7 +1369,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:54:05Z",
+            "pushedAt": "2026-12-20T19:09:49Z",
             "release": {
               "tag": "4.2.1",
               "publishedAt": "2026-12-04T10:00:10Z",
@@ -1386,7 +1409,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:54:08Z",
+            "pushedAt": "2026-12-20T19:10:24Z",
             "release": {
               "tag": "4.0.24",
               "publishedAt": "2026-12-04T10:01:43Z",
@@ -1429,7 +1452,7 @@
               "video-player"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:54:10Z",
+            "pushedAt": "2026-12-20T19:11:01Z",
             "release": {
               "tag": "1.2.15",
               "publishedAt": "2026-12-04T10:03:11Z",
@@ -1465,7 +1488,7 @@
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:54:13Z",
+            "pushedAt": "2026-12-20T19:11:37Z",
             "release": {
               "tag": "3.4.10",
               "publishedAt": "2026-12-04T10:04:45Z",
