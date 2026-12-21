@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-21T06:26:55.322Z",
+  "fetchedAt": "2026-12-21T15:11:30.689Z",
   "sectionCount": 9,
   "projectCount": 71,
   "sections": [
@@ -1052,11 +1052,11 @@
               "wheel-picker"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T19:05:08Z",
+            "pushedAt": "2026-12-21T15:05:22Z",
             "release": {
-              "tag": "3.1.22",
-              "publishedAt": "2026-12-04T10:04:37Z",
-              "url": "https://github.com/gfazioli/mantine-picker/releases/tag/3.1.22"
+              "tag": "3.2.0",
+              "publishedAt": "2026-12-21T15:05:08Z",
+              "url": "https://github.com/gfazioli/mantine-picker/releases/tag/3.2.0"
             },
             "ogImage": "/og/mantine-picker.webp",
             "defaultBranch": "master"
