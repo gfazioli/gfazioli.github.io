@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-22T06:20:35.936Z",
+  "fetchedAt": "2026-12-22T10:34:23.789Z",
   "sectionCount": 9,
   "projectCount": 71,
   "sections": [
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:56:36Z",
+            "pushedAt": "2026-12-22T06:33:24Z",
             "release": {
               "tag": "3.2.3",
               "publishedAt": "2026-12-05T19:31:17Z",
@@ -485,7 +485,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T18:55:58Z",
+            "pushedAt": "2026-12-22T09:43:28Z",
             "release": {
               "tag": "1.0.19",
               "publishedAt": "2026-12-04T09:58:51Z",
@@ -979,7 +979,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T19:04:05Z",
+            "pushedAt": "2026-12-22T09:23:18Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-13T14:48:11Z",
@@ -1015,11 +1015,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T05:23:13Z",
+            "pushedAt": "2026-12-22T10:26:47Z",
             "release": {
-              "tag": "4.1.0",
-              "publishedAt": "2026-12-14T09:58:53Z",
-              "url": "https://github.com/gfazioli/mantine-parallax/releases/tag/4.1.0"
+              "tag": "4.1.1",
+              "publishedAt": "2026-12-22T10:26:33Z",
+              "url": "https://github.com/gfazioli/mantine-parallax/releases/tag/4.1.1"
             },
             "ogImage": "/og/mantine-parallax.webp",
             "defaultBranch": "master"
@@ -1090,7 +1090,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T19:05:43Z",
+            "pushedAt": "2026-12-22T09:43:29Z",
             "release": {
               "tag": "2.3.0",
               "publishedAt": "2026-12-14T15:35:43Z",
@@ -1409,7 +1409,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T19:10:24Z",
+            "pushedAt": "2026-12-22T09:43:19Z",
             "release": {
               "tag": "4.0.24",
               "publishedAt": "2026-12-04T10:01:43Z",
