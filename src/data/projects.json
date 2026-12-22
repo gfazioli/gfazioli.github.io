@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-22T12:09:27.557Z",
+  "fetchedAt": "2026-12-22T12:26:30.122Z",
   "sectionCount": 9,
   "projectCount": 71,
   "sections": [
@@ -120,11 +120,11 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-14T21:06:27Z",
+            "pushedAt": "2026-12-22T12:11:12Z",
             "release": {
-              "tag": "v0.81.0",
-              "publishedAt": "2026-12-14T21:06:21Z",
-              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.81.0"
+              "tag": "v0.82.0",
+              "publishedAt": "2026-12-22T12:11:02Z",
+              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.82.0"
             },
             "ogImage": "/og/findergit.webp",
             "defaultBranch": "main"
@@ -197,11 +197,11 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-14T21:46:25Z",
+            "pushedAt": "2026-12-22T12:23:29Z",
             "release": {
-              "tag": "v0.75.0",
-              "publishedAt": "2026-12-14T21:46:20Z",
-              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.75.0"
+              "tag": "v0.75.1",
+              "publishedAt": "2026-12-22T12:23:24Z",
+              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.75.1"
             },
             "ogImage": "/og/lancetta.webp",
             "defaultBranch": "main"
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T06:33:24Z",
+            "pushedAt": "2026-12-22T12:13:26Z",
             "release": {
               "tag": "3.2.3",
               "publishedAt": "2026-12-05T19:31:17Z",
@@ -744,7 +744,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T19:00:15Z",
+            "pushedAt": "2026-12-22T12:12:51Z",
             "release": {
               "tag": "3.7.10",
               "publishedAt": "2026-12-04T10:01:58Z",
@@ -861,7 +861,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T00:23:30Z",
+            "pushedAt": "2026-12-22T12:13:27Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-05T18:44:45Z",
@@ -979,7 +979,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T09:23:18Z",
+            "pushedAt": "2026-12-22T12:13:27Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-13T14:48:11Z",
@@ -1369,7 +1369,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-20T19:09:49Z",
+            "pushedAt": "2026-12-22T12:11:10Z",
             "release": {
               "tag": "4.2.1",
               "publishedAt": "2026-12-04T10:00:10Z",
@@ -1409,7 +1409,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T09:43:19Z",
+            "pushedAt": "2026-12-22T12:12:51Z",
             "release": {
               "tag": "4.0.24",
               "publishedAt": "2026-12-04T10:01:43Z",
@@ -1488,7 +1488,7 @@
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-21T20:24:22Z",
+            "pushedAt": "2026-12-22T12:12:51Z",
             "release": {
               "tag": "3.4.10",
               "publishedAt": "2026-12-04T10:04:45Z",
