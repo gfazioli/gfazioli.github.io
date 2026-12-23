@@ -1,8 +1,8 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-23T09:35:29.079Z",
+  "fetchedAt": "2026-12-23T13:41:51.872Z",
   "sectionCount": 9,
-  "projectCount": 72,
+  "projectCount": 73,
   "sections": [
     {
       "id": "core",
@@ -704,7 +704,7 @@
             "fullName": "gfazioli/mantine-flip",
             "url": "https://github.com/gfazioli/mantine-flip",
             "stars": 32,
-            "forks": 1,
+            "forks": 2,
             "topics": [
               "component",
               "extension",
@@ -721,7 +721,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T16:49:24Z",
+            "pushedAt": "2026-12-23T13:34:36Z",
             "release": {
               "tag": "4.0.26",
               "publishedAt": "2026-12-04T09:58:41Z",
@@ -903,7 +903,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T16:50:57Z",
+            "pushedAt": "2026-12-23T12:42:14Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-05T18:44:45Z",
@@ -1032,6 +1032,50 @@
           }
         },
         {
+          "displayName": "Mantine Orb",
+          "url": "https://gfazioli.github.io/mantine-orb/",
+          "description": "The face of a voice or AI feature in a Mantine app: a sphere of liquid light that is idle, listens, thinks and speaks, follows the voice and takes its colors from your theme, with a hold-to-talk `Orb.Button` and a `useAudioLevel` hook.",
+          "external": false,
+          "githubRepo": {
+            "name": "mantine-orb",
+            "fullName": "gfazioli/mantine-orb",
+            "url": "https://github.com/gfazioli/mantine-orb",
+            "stars": 0,
+            "forks": 0,
+            "topics": [
+              "ai",
+              "assistant",
+              "audio",
+              "audio-visualizer",
+              "component",
+              "extension",
+              "library",
+              "mantine",
+              "mantine-ui",
+              "mantine-v9",
+              "nextjs",
+              "orb",
+              "react",
+              "react-component",
+              "reactjs",
+              "shader",
+              "typescript",
+              "ui",
+              "voice",
+              "webgl"
+            ],
+            "language": "TypeScript",
+            "pushedAt": "2026-12-23T13:37:22Z",
+            "release": {
+              "tag": "1.0.0",
+              "publishedAt": "2026-12-23T13:37:01Z",
+              "url": "https://github.com/gfazioli/mantine-orb/releases/tag/1.0.0"
+            },
+            "ogImage": "/og/mantine-orb.webp",
+            "defaultBranch": "master"
+          }
+        },
+        {
           "displayName": "Mantine Parallax",
           "url": "https://gfazioli.github.io/mantine-parallax/",
           "description": "A Mantine component that replicates the Apple TV Card effect and adds parallax effects.",
@@ -1132,7 +1176,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T16:52:40Z",
+            "pushedAt": "2026-12-23T09:47:43Z",
             "release": {
               "tag": "2.3.0",
               "publishedAt": "2026-12-14T15:35:43Z",
@@ -1210,7 +1254,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-22T20:23:28Z",
+            "pushedAt": "2026-12-23T11:29:27Z",
             "release": {
               "tag": "4.1.22",
               "publishedAt": "2026-12-04T09:57:08Z",
