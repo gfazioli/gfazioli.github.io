@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-24T12:47:03.333Z",
+  "fetchedAt": "2026-12-24T15:40:15.672Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -168,11 +168,11 @@
               "workbench"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-11T15:01:39Z",
+            "pushedAt": "2026-12-24T15:37:42Z",
             "release": {
-              "tag": "v0.2.0",
-              "publishedAt": "2026-11-28T21:54:16Z",
-              "url": "https://github.com/gfazioli/floppeek/releases/tag/v0.2.0"
+              "tag": "v0.3.0",
+              "publishedAt": "2026-12-24T15:37:46Z",
+              "url": "https://github.com/gfazioli/floppeek/releases/tag/v0.3.0"
             },
             "ogImage": "/og/floppeek.webp",
             "defaultBranch": "main"
@@ -442,11 +442,11 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:23:08Z",
+            "pushedAt": "2026-12-24T15:37:20Z",
             "release": {
-              "tag": "3.2.4",
-              "publishedAt": "2026-12-24T12:22:56Z",
-              "url": "https://github.com/gfazioli/mantine-border-animate/releases/tag/3.2.4"
+              "tag": "3.3.0",
+              "publishedAt": "2026-12-24T15:37:07Z",
+              "url": "https://github.com/gfazioli/mantine-border-animate/releases/tag/3.3.0"
             },
             "ogImage": "/og/mantine-border-animate.webp",
             "defaultBranch": "master"
@@ -645,7 +645,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:25:05Z",
+            "pushedAt": "2026-12-24T15:35:36Z",
             "release": {
               "tag": "2.1.6",
               "publishedAt": "2026-12-24T12:24:54Z",
@@ -944,7 +944,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:28:39Z",
+            "pushedAt": "2026-12-24T15:35:46Z",
             "release": {
               "tag": "5.0.13",
               "publishedAt": "2026-12-24T12:28:24Z",
@@ -1254,7 +1254,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:34:32Z",
+            "pushedAt": "2026-12-24T15:35:30Z",
             "release": {
               "tag": "4.1.23",
               "publishedAt": "2026-12-24T12:34:19Z",
@@ -1341,7 +1341,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:44:53Z",
+            "pushedAt": "2026-12-24T15:35:24Z",
             "release": {
               "tag": "2.2.24",
               "publishedAt": "2026-12-24T12:44:41Z",
