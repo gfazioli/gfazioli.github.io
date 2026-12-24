@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-24T06:20:31.076Z",
+  "fetchedAt": "2026-12-24T07:55:03.924Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -721,11 +721,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-23T13:53:56Z",
+            "pushedAt": "2026-12-24T07:52:30Z",
             "release": {
-              "tag": "4.0.26",
-              "publishedAt": "2026-12-04T09:58:41Z",
-              "url": "https://github.com/gfazioli/mantine-flip/releases/tag/4.0.26"
+              "tag": "4.1.0",
+              "publishedAt": "2026-12-24T07:52:17Z",
+              "url": "https://github.com/gfazioli/mantine-flip/releases/tag/4.1.0"
             },
             "ogImage": "/og/mantine-flip.webp",
             "defaultBranch": "master"
@@ -1065,7 +1065,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-23T18:59:07Z",
+            "pushedAt": "2026-12-24T07:09:40Z",
             "release": {
               "tag": "1.0.0",
               "publishedAt": "2026-12-23T13:37:01Z",
