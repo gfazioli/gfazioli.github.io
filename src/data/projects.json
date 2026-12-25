@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-25T10:07:18.685Z",
+  "fetchedAt": "2026-12-25T10:34:44.697Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -168,7 +168,7 @@
               "workbench"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-25T10:05:07Z",
+            "pushedAt": "2026-12-25T10:30:18Z",
             "release": {
               "tag": "v0.3.0",
               "publishedAt": "2026-12-24T15:37:46Z",
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-25T07:48:30Z",
+            "pushedAt": "2026-12-25T10:28:38Z",
             "release": {
               "tag": "3.3.0",
               "publishedAt": "2026-12-24T15:37:07Z",
@@ -528,7 +528,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:41:49Z",
+            "pushedAt": "2026-12-25T10:07:34Z",
             "release": {
               "tag": "4.2.2",
               "publishedAt": "2026-12-24T12:41:37Z",
@@ -1577,11 +1577,11 @@
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-25T10:06:10Z",
+            "pushedAt": "2026-12-25T10:28:17Z",
             "release": {
-              "tag": "3.5.0",
-              "publishedAt": "2026-12-25T10:01:20Z",
-              "url": "https://github.com/gfazioli/mantine-window/releases/tag/3.5.0"
+              "tag": "3.5.1",
+              "publishedAt": "2026-12-25T10:28:02Z",
+              "url": "https://github.com/gfazioli/mantine-window/releases/tag/3.5.1"
             },
             "ogImage": "/og/mantine-window.webp",
             "defaultBranch": "master"
