@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-25T06:20:31.670Z",
+  "fetchedAt": "2026-12-25T10:07:18.685Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -168,7 +168,7 @@
               "workbench"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-24T15:45:39Z",
+            "pushedAt": "2026-12-25T10:05:07Z",
             "release": {
               "tag": "v0.3.0",
               "publishedAt": "2026-12-24T15:37:46Z",
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T15:37:20Z",
+            "pushedAt": "2026-12-25T07:48:30Z",
             "release": {
               "tag": "3.3.0",
               "publishedAt": "2026-12-24T15:37:07Z",
@@ -645,7 +645,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T15:42:56Z",
+            "pushedAt": "2026-12-25T07:48:26Z",
             "release": {
               "tag": "2.2.0",
               "publishedAt": "2026-12-24T15:42:41Z",
@@ -944,7 +944,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T15:42:08Z",
+            "pushedAt": "2026-12-25T07:48:33Z",
             "release": {
               "tag": "5.0.14",
               "publishedAt": "2026-12-24T15:41:56Z",
@@ -1254,7 +1254,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T15:43:41Z",
+            "pushedAt": "2026-12-25T07:48:24Z",
             "release": {
               "tag": "4.2.0",
               "publishedAt": "2026-12-24T15:43:28Z",
@@ -1341,7 +1341,7 @@
               "webgl"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T15:44:26Z",
+            "pushedAt": "2026-12-25T07:48:21Z",
             "release": {
               "tag": "2.3.0",
               "publishedAt": "2026-12-24T15:44:12Z",
@@ -1562,23 +1562,26 @@
             "topics": [
               "component",
               "draggable",
+              "drop-zones",
               "extension",
               "floating-window",
+              "headless",
               "mantine",
               "mantine-ui",
               "mantine-v9",
               "react",
               "react-component",
               "resizable",
+              "snapping",
               "typescript",
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:41:52Z",
+            "pushedAt": "2026-12-25T10:06:10Z",
             "release": {
-              "tag": "3.4.11",
-              "publishedAt": "2026-12-24T12:41:40Z",
-              "url": "https://github.com/gfazioli/mantine-window/releases/tag/3.4.11"
+              "tag": "3.5.0",
+              "publishedAt": "2026-12-25T10:01:20Z",
+              "url": "https://github.com/gfazioli/mantine-window/releases/tag/3.5.0"
             },
             "ogImage": "/og/mantine-window.webp",
             "defaultBranch": "master"
