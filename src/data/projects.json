@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-25T10:34:44.697Z",
+  "fetchedAt": "2026-12-25T19:30:40.128Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -168,7 +168,7 @@
               "workbench"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-25T10:30:18Z",
+            "pushedAt": "2026-12-25T10:50:37Z",
             "release": {
               "tag": "v0.3.0",
               "publishedAt": "2026-12-24T15:37:46Z",
@@ -216,7 +216,7 @@
             "name": "netfox-website",
             "fullName": "gfazioli/netfox-website",
             "url": "https://github.com/gfazioli/netfox-website",
-            "stars": 15,
+            "stars": 16,
             "forks": 0,
             "topics": [
               "macos",
@@ -266,7 +266,7 @@
             "name": "octoscope",
             "fullName": "gfazioli/octoscope",
             "url": "https://github.com/gfazioli/octoscope",
-            "stars": 81,
+            "stars": 82,
             "forks": 4,
             "topics": [
               "bubbletea",
@@ -282,11 +282,11 @@
               "tui"
             ],
             "language": "Go",
-            "pushedAt": "2026-12-13T11:14:20Z",
+            "pushedAt": "2026-12-25T19:23:20Z",
             "release": {
-              "tag": "v0.42.1",
-              "publishedAt": "2026-12-13T11:17:39Z",
-              "url": "https://github.com/gfazioli/octoscope/releases/tag/v0.42.1"
+              "tag": "v0.43.0",
+              "publishedAt": "2026-12-25T19:27:11Z",
+              "url": "https://github.com/gfazioli/octoscope/releases/tag/v0.43.0"
             },
             "ogImage": "/og/octoscope.webp",
             "defaultBranch": "main"
@@ -442,7 +442,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-25T10:28:38Z",
+            "pushedAt": "2026-12-25T10:52:45Z",
             "release": {
               "tag": "3.3.0",
               "publishedAt": "2026-12-24T15:37:07Z",
@@ -1455,7 +1455,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-24T12:36:50Z",
+            "pushedAt": "2026-12-25T18:49:42Z",
             "release": {
               "tag": "4.2.2",
               "publishedAt": "2026-12-24T12:36:38Z",
@@ -1577,7 +1577,7 @@
               "window"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-25T10:28:17Z",
+            "pushedAt": "2026-12-25T10:52:01Z",
             "release": {
               "tag": "3.5.1",
               "publishedAt": "2026-12-25T10:28:02Z",
