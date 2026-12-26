@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-26T10:11:40.438Z",
+  "fetchedAt": "2026-12-26T11:30:43.248Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -528,11 +528,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-25T10:07:34Z",
+            "pushedAt": "2026-12-26T11:24:53Z",
             "release": {
-              "tag": "4.2.2",
-              "publishedAt": "2026-12-24T12:41:37Z",
-              "url": "https://github.com/gfazioli/mantine-clock/releases/tag/4.2.2"
+              "tag": "4.3.0",
+              "publishedAt": "2026-12-26T11:24:37Z",
+              "url": "https://github.com/gfazioli/mantine-clock/releases/tag/4.3.0"
             },
             "ogImage": "/og/mantine-clock.webp",
             "defaultBranch": "master"
@@ -1455,7 +1455,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T10:05:09Z",
+            "pushedAt": "2026-12-26T10:29:45Z",
             "release": {
               "tag": "4.3.0",
               "publishedAt": "2026-12-26T10:04:56Z",
