@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-26T08:32:10.632Z",
+  "fetchedAt": "2026-12-26T10:11:40.438Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -1455,11 +1455,11 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-25T19:55:51Z",
+            "pushedAt": "2026-12-26T10:05:09Z",
             "release": {
-              "tag": "4.2.2",
-              "publishedAt": "2026-12-24T12:36:38Z",
-              "url": "https://github.com/gfazioli/mantine-split-pane/releases/tag/4.2.2"
+              "tag": "4.3.0",
+              "publishedAt": "2026-12-26T10:04:56Z",
+              "url": "https://github.com/gfazioli/mantine-split-pane/releases/tag/4.3.0"
             },
             "ogImage": "/og/mantine-split-pane.webp",
             "defaultBranch": "master"
