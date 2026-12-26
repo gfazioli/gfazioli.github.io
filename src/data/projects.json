@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-26T21:36:23.067Z",
+  "fetchedAt": "2026-12-26T23:14:02.307Z",
   "sectionCount": 9,
   "projectCount": 74,
   "sections": [
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-26T19:29:49Z",
+            "pushedAt": "2026-12-26T22:27:01Z",
             "release": {
               "tag": "v0.82.0",
               "publishedAt": "2026-12-22T12:11:02Z",
@@ -1581,11 +1581,11 @@
               "wallet"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T21:35:35Z",
+            "pushedAt": "2026-12-26T23:11:34Z",
             "release": {
-              "tag": "1.0.1",
-              "publishedAt": "2026-12-26T21:24:39Z",
-              "url": "https://github.com/gfazioli/mantine-wallet/releases/tag/1.0.1"
+              "tag": "1.0.2",
+              "publishedAt": "2026-12-26T23:02:15Z",
+              "url": "https://github.com/gfazioli/mantine-wallet/releases/tag/1.0.2"
             },
             "ogImage": "/og/mantine-wallet.webp",
             "defaultBranch": "master"
