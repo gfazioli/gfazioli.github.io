@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-26T06:18:43.463Z",
+  "fetchedAt": "2026-12-26T08:32:10.632Z",
   "sectionCount": 9,
   "projectCount": 73,
   "sections": [
@@ -197,11 +197,11 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-22T12:23:29Z",
+            "pushedAt": "2026-12-26T08:29:18Z",
             "release": {
-              "tag": "v0.75.1",
-              "publishedAt": "2026-12-22T12:23:24Z",
-              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.75.1"
+              "tag": "v0.76.0",
+              "publishedAt": "2026-12-26T08:29:13Z",
+              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.76.0"
             },
             "ogImage": "/og/lancetta.webp",
             "defaultBranch": "main"
