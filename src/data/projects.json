@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-26T21:27:12.678Z",
+  "fetchedAt": "2026-12-26T21:36:23.067Z",
   "sectionCount": 9,
   "projectCount": 74,
   "sections": [
@@ -1557,7 +1557,7 @@
             "name": "mantine-wallet",
             "fullName": "gfazioli/mantine-wallet",
             "url": "https://github.com/gfazioli/mantine-wallet",
-            "stars": 0,
+            "stars": 1,
             "forks": 0,
             "topics": [
               "boarding-pass",
@@ -1581,7 +1581,7 @@
               "wallet"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T21:24:52Z",
+            "pushedAt": "2026-12-26T21:35:35Z",
             "release": {
               "tag": "1.0.1",
               "publishedAt": "2026-12-26T21:24:39Z",
