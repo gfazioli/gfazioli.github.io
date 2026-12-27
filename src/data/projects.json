@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-27T06:18:50.361Z",
+  "fetchedAt": "2026-12-27T11:30:22.850Z",
   "sectionCount": 9,
   "projectCount": 74,
   "sections": [
@@ -110,7 +110,7 @@
             "name": "findergit-website",
             "fullName": "gfazioli/findergit-website",
             "url": "https://github.com/gfazioli/findergit-website",
-            "stars": 19,
+            "stars": 20,
             "forks": 2,
             "topics": [
               "macos",
@@ -120,11 +120,11 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-26T23:27:53Z",
+            "pushedAt": "2026-12-27T11:27:48Z",
             "release": {
-              "tag": "v0.83.0",
-              "publishedAt": "2026-12-26T23:27:46Z",
-              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.83.0"
+              "tag": "v0.84.0",
+              "publishedAt": "2026-12-27T11:27:41Z",
+              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.84.0"
             },
             "ogImage": "/og/findergit.webp",
             "defaultBranch": "main"
@@ -282,7 +282,7 @@
               "tui"
             ],
             "language": "Go",
-            "pushedAt": "2026-12-25T19:23:20Z",
+            "pushedAt": "2026-12-27T10:42:02Z",
             "release": {
               "tag": "v0.43.0",
               "publishedAt": "2026-12-25T19:27:11Z",
@@ -1581,7 +1581,7 @@
               "wallet"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T23:11:34Z",
+            "pushedAt": "2026-12-27T10:55:09Z",
             "release": {
               "tag": "1.0.2",
               "publishedAt": "2026-12-26T23:02:15Z",
