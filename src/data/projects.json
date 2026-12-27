@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-26T23:30:50.885Z",
+  "fetchedAt": "2026-12-27T06:18:50.361Z",
   "sectionCount": 9,
   "projectCount": 74,
   "sections": [
@@ -528,7 +528,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T21:10:23Z",
+            "pushedAt": "2026-12-27T04:31:55Z",
             "release": {
               "tag": "4.3.0",
               "publishedAt": "2026-12-26T11:24:37Z",
@@ -721,7 +721,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T21:13:01Z",
+            "pushedAt": "2026-12-27T04:31:54Z",
             "release": {
               "tag": "4.1.1",
               "publishedAt": "2026-12-24T12:25:01Z",
@@ -1380,7 +1380,7 @@
               "view-transitions"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T21:18:38Z",
+            "pushedAt": "2026-12-26T23:32:20Z",
             "release": {
               "tag": "1.0.1",
               "publishedAt": "2026-12-24T12:34:19Z",
@@ -1475,7 +1475,7 @@
             "fullName": "gfazioli/mantine-text-animate",
             "url": "https://github.com/gfazioli/mantine-text-animate",
             "stars": 20,
-            "forks": 2,
+            "forks": 3,
             "topics": [
               "mantine",
               "mantine-hooks",
