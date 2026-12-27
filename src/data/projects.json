@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-27T11:30:22.850Z",
+  "fetchedAt": "2026-12-27T20:46:23.336Z",
   "sectionCount": 9,
   "projectCount": 74,
   "sections": [
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-27T11:27:48Z",
+            "pushedAt": "2026-12-27T18:18:48Z",
             "release": {
               "tag": "v0.84.0",
               "publishedAt": "2026-12-27T11:27:41Z",
@@ -226,11 +226,11 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-23T09:32:15Z",
+            "pushedAt": "2026-12-27T20:42:56Z",
             "release": {
-              "tag": "v0.63.0",
-              "publishedAt": "2026-12-23T09:32:09Z",
-              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.63.0"
+              "tag": "v0.64.0",
+              "publishedAt": "2026-12-27T20:42:51Z",
+              "url": "https://github.com/gfazioli/netfox-website/releases/tag/v0.64.0"
             },
             "ogImage": "/og/netfox.webp",
             "defaultBranch": "main"
@@ -744,7 +744,7 @@
             "forks": 0,
             "topics": [],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T21:13:00Z",
+            "pushedAt": "2026-12-27T20:42:31Z",
             "release": {
               "tag": "1.0.1",
               "publishedAt": "2026-12-24T12:25:01Z",
@@ -1581,7 +1581,7 @@
               "wallet"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-27T10:55:09Z",
+            "pushedAt": "2026-12-27T12:36:38Z",
             "release": {
               "tag": "1.0.2",
               "publishedAt": "2026-12-26T23:02:15Z",
