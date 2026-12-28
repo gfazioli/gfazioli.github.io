@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-28T06:28:48.444Z",
+  "fetchedAt": "2026-12-28T10:02:31.175Z",
   "sectionCount": 9,
   "projectCount": 74,
   "sections": [
@@ -120,11 +120,11 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-27T18:18:48Z",
+            "pushedAt": "2026-12-28T09:59:34Z",
             "release": {
-              "tag": "v0.84.0",
-              "publishedAt": "2026-12-27T11:27:41Z",
-              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.84.0"
+              "tag": "v0.85.0",
+              "publishedAt": "2026-12-28T09:59:27Z",
+              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.85.0"
             },
             "ogImage": "/og/findergit.webp",
             "defaultBranch": "main"
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-27T22:06:33Z",
+            "pushedAt": "2026-12-28T08:15:38Z",
             "release": {
               "tag": "v0.64.0",
               "publishedAt": "2026-12-27T20:42:51Z",
@@ -1495,7 +1495,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-26T21:20:16Z",
+            "pushedAt": "2026-12-28T07:56:48Z",
             "release": {
               "tag": "4.0.25",
               "publishedAt": "2026-12-24T12:36:41Z",
