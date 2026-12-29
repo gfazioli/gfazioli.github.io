@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-29T14:43:23.748Z",
+  "fetchedAt": "2026-12-29T14:47:20.348Z",
   "sectionCount": 9,
   "projectCount": 76,
   "sections": [
@@ -1625,11 +1625,11 @@
               "video-player"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-29T12:53:35Z",
+            "pushedAt": "2026-12-29T14:45:03Z",
             "release": {
-              "tag": "1.2.16",
-              "publishedAt": "2026-12-24T12:37:06Z",
-              "url": "https://github.com/gfazioli/mantine-video/releases/tag/1.2.16"
+              "tag": "1.2.17",
+              "publishedAt": "2026-12-29T14:44:48Z",
+              "url": "https://github.com/gfazioli/mantine-video/releases/tag/1.2.17"
             },
             "ogImage": "/og/mantine-video.webp",
             "defaultBranch": "master"
