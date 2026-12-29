@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-29T09:28:19.478Z",
+  "fetchedAt": "2026-12-29T11:55:48.529Z",
   "sectionCount": 9,
   "projectCount": 75,
   "sections": [
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-28T09:59:34Z",
+            "pushedAt": "2026-12-29T11:30:34Z",
             "release": {
               "tag": "v0.85.0",
               "publishedAt": "2026-12-28T09:59:27Z",
@@ -399,11 +399,11 @@
               "web-audio-api"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-29T09:18:59Z",
+            "pushedAt": "2026-12-29T11:52:21Z",
             "release": {
-              "tag": "1.1.16",
-              "publishedAt": "2026-12-29T09:18:40Z",
-              "url": "https://github.com/gfazioli/mantine-audio/releases/tag/1.1.16"
+              "tag": "1.1.17",
+              "publishedAt": "2026-12-29T11:52:08Z",
+              "url": "https://github.com/gfazioli/mantine-audio/releases/tag/1.1.17"
             },
             "ogImage": "/og/mantine-audio.webp",
             "defaultBranch": "master"
@@ -830,7 +830,7 @@
               "typescript"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-29T09:22:48Z",
+            "pushedAt": "2026-12-29T09:55:22Z",
             "release": {
               "tag": "3.7.11",
               "publishedAt": "2026-12-24T12:28:41Z",
@@ -867,7 +867,7 @@
               "ui"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-29T09:21:30Z",
+            "pushedAt": "2026-12-29T11:50:05Z",
             "release": {
               "tag": "4.0.27",
               "publishedAt": "2026-12-29T09:21:12Z",
@@ -1539,7 +1539,7 @@
               "typewriterjs"
             ],
             "language": "TypeScript",
-            "pushedAt": "2026-12-29T09:25:28Z",
+            "pushedAt": "2026-12-29T10:44:43Z",
             "release": {
               "tag": "4.1.0",
               "publishedAt": "2026-12-28T14:34:24Z",
