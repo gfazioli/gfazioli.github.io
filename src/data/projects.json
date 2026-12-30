@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-30T06:20:18.578Z",
+  "fetchedAt": "2026-12-30T11:31:38.527Z",
   "sectionCount": 9,
   "projectCount": 76,
   "sections": [
@@ -120,11 +120,11 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-29T12:06:52Z",
+            "pushedAt": "2026-12-30T11:27:16Z",
             "release": {
-              "tag": "v0.86.0",
-              "publishedAt": "2026-12-29T12:06:44Z",
-              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.86.0"
+              "tag": "v0.86.1",
+              "publishedAt": "2026-12-30T11:27:09Z",
+              "url": "https://github.com/gfazioli/findergit-website/releases/tag/v0.86.1"
             },
             "ogImage": "/og/findergit.webp",
             "defaultBranch": "main"
@@ -197,11 +197,11 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-26T08:29:18Z",
+            "pushedAt": "2026-12-30T11:26:41Z",
             "release": {
-              "tag": "v0.76.0",
-              "publishedAt": "2026-12-26T08:29:13Z",
-              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.76.0"
+              "tag": "v0.76.1",
+              "publishedAt": "2026-12-30T11:16:33Z",
+              "url": "https://github.com/gfazioli/lancetta-website/releases/tag/v0.76.1"
             },
             "ogImage": "/og/lancetta.webp",
             "defaultBranch": "main"
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-29T07:44:51Z",
+            "pushedAt": "2026-12-30T11:02:18Z",
             "release": {
               "tag": "v0.65.0",
               "publishedAt": "2026-12-28T22:28:05Z",
