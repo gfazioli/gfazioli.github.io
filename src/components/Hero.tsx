@@ -80,7 +80,8 @@ export function Hero({ lang, dict }: HeroProps) {
                 <Text size="sm" c="orange" fw={600} tt="uppercase" lts={2}>
                   {dict.hero.kicker}
                 </Text>
-                <Title order={1} fz={{ base: 48, sm: 80 }} lh={1} fw={800}>
+                {/* 48px beside the logo is wider than a phone under 400px */}
+                <Title order={1} fz={{ base: "min(48px, 10.4vw)", sm: 80 }} lh={1} fw={800}>
                   <span className="hero-title-gradient">Undolog</span>
                   <span className="text-orange-400">.</span>
                 </Title>
