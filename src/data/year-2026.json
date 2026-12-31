@@ -92,9 +92,9 @@
         {
           "name": "Manovella",
           "url": "https://manovella.mov",
-          "releases": 12,
+          "releases": 13,
           "first": "v1.18.0",
-          "last": "v1.31.1"
+          "last": "v1.32.0"
         }
       ]
     },
