@@ -1,4 +1,4 @@
-import type { Lang } from "@/lib/i18n/dictionaries";
+import { LOCALE, type Lang } from "@/lib/i18n/dictionaries";
 import { projects, type ProjectEntry, type SectionId } from "@/lib/projects";
 
 export const SITE_URL = "https://gfazioli.github.io";
@@ -61,6 +61,29 @@ function projectNode(entry: ProjectEntry, section: SectionId) {
   };
 }
 
+/** Who publishes the site and what the site is: every page's graph names both. */
+export function siteNodes(lang: Lang) {
+  return [
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#person`,
+      name: "Giovambattista Fazioli",
+      alternateName: "Undolog",
+      url: SITE_URL,
+      sameAs: PROFILES,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "Undolog",
+      description: SITE_DESCRIPTION[lang],
+      inLanguage: LOCALE[lang],
+      publisher: { "@id": `${SITE_URL}/#person` },
+    },
+  ];
+}
+
 /**
  * One `@graph` per page: who publishes this, what the site is, and the
  * projects it lists. Everything here is read from `projects.json` or from
@@ -73,30 +96,14 @@ export function buildJsonLd(lang: Lang) {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Person",
-        "@id": `${SITE_URL}/#person`,
-        name: "Giovambattista Fazioli",
-        alternateName: "Undolog",
-        url: SITE_URL,
-        sameAs: PROFILES,
-      },
-      {
-        "@type": "WebSite",
-        "@id": `${SITE_URL}/#website`,
-        url: SITE_URL,
-        name: "Undolog",
-        description: SITE_DESCRIPTION[lang],
-        inLanguage: lang === "it" ? "it-IT" : "en-US",
-        publisher: { "@id": `${SITE_URL}/#person` },
-      },
+      ...siteNodes(lang),
       {
         "@type": "CollectionPage",
         "@id": `${url}#page`,
         url,
         name: SITE_TITLE[lang],
         description: SITE_DESCRIPTION[lang],
-        inLanguage: lang === "it" ? "it-IT" : "en-US",
+        inLanguage: LOCALE[lang],
         isPartOf: { "@id": `${SITE_URL}/#website` },
         about: { "@id": `${SITE_URL}/#person` },
         mainEntity: {

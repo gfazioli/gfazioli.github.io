@@ -1,0 +1,438 @@
+{
+  "year": 2026,
+  "final": false,
+  "through": "2026-12-31",
+  "card": {
+    "width": 880,
+    "height": 1042,
+    "contributions": 30567,
+    "commits": 11058,
+    "pullRequests": 2879,
+    "releases": 1429,
+    "stars": 406,
+    "activeDays": 326,
+    "streak": 67
+  },
+  "groups": [
+    {
+      "id": "core",
+      "title": "Flagship",
+      "titleIt": "Progetti principali",
+      "projects": [
+        {
+          "name": "WP Bones",
+          "url": "https://wpbones.com",
+          "releases": 27,
+          "first": "v1.11.0",
+          "last": "v3.5.0"
+        },
+        {
+          "name": "Amiga Assembly Library",
+          "url": "https://amiga-assembly-library.vercel.app/",
+          "releases": 23,
+          "first": "v6.0.0",
+          "last": "v6.0.22"
+        }
+      ]
+    },
+    {
+      "id": "macos",
+      "title": "macOS apps",
+      "titleIt": "App macOS",
+      "projects": [
+        {
+          "name": "FinderGit",
+          "url": "https://findergit.app",
+          "releases": 127,
+          "first": "v0.1.0",
+          "last": "v0.86.2"
+        },
+        {
+          "name": "Netfox",
+          "url": "https://netfox.app",
+          "releases": 91,
+          "first": "v0.1.0",
+          "last": "v0.65.0"
+        },
+        {
+          "name": "Lancetta",
+          "url": "https://lancetta.app",
+          "releases": 71,
+          "first": "v0.2.0",
+          "last": "v0.76.1"
+        },
+        {
+          "name": "Floppeek",
+          "url": "https://gfazioli.github.io/floppeek/",
+          "releases": 3,
+          "first": "v0.1.0",
+          "last": "v0.3.0"
+        }
+      ]
+    },
+    {
+      "id": "cli",
+      "title": "CLI & Terminal",
+      "titleIt": "CLI & Terminale",
+      "projects": [
+        {
+          "name": "octoscope",
+          "url": "https://gfazioli.github.io/octoscope/",
+          "releases": 63,
+          "first": "v0.3.0",
+          "last": "v0.43.0"
+        },
+        {
+          "name": "glancecard",
+          "url": "https://gfazioli.github.io/glancecard/",
+          "releases": 16,
+          "first": "v0.1.0",
+          "last": "v1.2.0"
+        },
+        {
+          "name": "Manovella",
+          "url": "https://manovella.mov",
+          "releases": 12,
+          "first": "v1.18.0",
+          "last": "v1.31.1"
+        }
+      ]
+    },
+    {
+      "id": "mantine",
+      "title": "Mantine UI Components",
+      "titleIt": "Componenti Mantine UI",
+      "projects": [
+        {
+          "name": "Mantine Split Pane",
+          "url": "https://gfazioli.github.io/mantine-split-pane/",
+          "releases": 44,
+          "first": "2.5.7",
+          "last": "4.3.0"
+        },
+        {
+          "name": "Mantine Window",
+          "url": "https://gfazioli.github.io/mantine-window/",
+          "releases": 43,
+          "first": "0.6.5",
+          "last": "3.5.1"
+        },
+        {
+          "name": "Mantine Flip",
+          "url": "https://gfazioli.github.io/mantine-flip/",
+          "releases": 41,
+          "first": "2.5.8",
+          "last": "4.1.1"
+        },
+        {
+          "name": "Mantine Led",
+          "url": "https://gfazioli.github.io/mantine-led/",
+          "releases": 41,
+          "first": "0.9.1",
+          "last": "4.0.27"
+        },
+        {
+          "name": "Mantine Border Animate",
+          "url": "https://gfazioli.github.io/mantine-border-animate/",
+          "releases": 39,
+          "first": "0.3.3",
+          "last": "3.3.0"
+        },
+        {
+          "name": "Mantine Json Tree",
+          "url": "https://gfazioli.github.io/mantine-json-tree/",
+          "releases": 39,
+          "first": "1.1.4",
+          "last": "3.7.12"
+        },
+        {
+          "name": "Mantine Clock",
+          "url": "https://gfazioli.github.io/mantine-clock/",
+          "releases": 38,
+          "first": "2.1.12",
+          "last": "4.3.0"
+        },
+        {
+          "name": "Mantine Onboarding Tour",
+          "url": "https://gfazioli.github.io/mantine-onboarding-tour/",
+          "releases": 37,
+          "first": "2.6.6",
+          "last": "4.2.1"
+        },
+        {
+          "name": "Mantine Text Animate",
+          "url": "https://gfazioli.github.io/mantine-text-animate/",
+          "releases": 37,
+          "first": "2.3.10",
+          "last": "4.1.1"
+        },
+        {
+          "name": "Mantine List View Table",
+          "url": "https://gfazioli.github.io/mantine-list-view-table/",
+          "releases": 36,
+          "first": "1.1.10",
+          "last": "4.2.1"
+        },
+        {
+          "name": "Mantine Marquee",
+          "url": "https://gfazioli.github.io/mantine-marquee/",
+          "releases": 36,
+          "first": "2.6.10",
+          "last": "5.0.14"
+        },
+        {
+          "name": "Mantine Parallax",
+          "url": "https://gfazioli.github.io/mantine-parallax/",
+          "releases": 36,
+          "first": "2.5.12",
+          "last": "4.1.2"
+        },
+        {
+          "name": "Mantine Spinner",
+          "url": "https://gfazioli.github.io/mantine-spinner/",
+          "releases": 36,
+          "first": "2.3.10",
+          "last": "4.1.24"
+        },
+        {
+          "name": "Mantine Mask",
+          "url": "https://gfazioli.github.io/mantine-mask/",
+          "releases": 35,
+          "first": "0.5.5",
+          "last": "2.0.25"
+        },
+        {
+          "name": "Mantine Compare",
+          "url": "https://gfazioli.github.io/mantine-compare/",
+          "releases": 32,
+          "first": "0.5.1",
+          "last": "2.0.1"
+        },
+        {
+          "name": "Mantine Picker",
+          "url": "https://gfazioli.github.io/mantine-picker/",
+          "releases": 32,
+          "first": "2.3.10",
+          "last": "3.2.1"
+        },
+        {
+          "name": "Mantine Rings Progress",
+          "url": "https://gfazioli.github.io/mantine-rings-progress/",
+          "releases": 32,
+          "first": "2.3.9",
+          "last": "4.2.0"
+        },
+        {
+          "name": "Mantine Scene",
+          "url": "https://gfazioli.github.io/mantine-scene/",
+          "releases": 31,
+          "first": "1.0.0",
+          "last": "2.3.0"
+        },
+        {
+          "name": "Mantine Reflection",
+          "url": "https://gfazioli.github.io/mantine-reflection/",
+          "releases": 30,
+          "first": "2.3.10",
+          "last": "3.0.24"
+        },
+        {
+          "name": "Mantine Depth Select",
+          "url": "https://gfazioli.github.io/mantine-depth-select/",
+          "releases": 29,
+          "first": "1.0.0",
+          "last": "2.2.0"
+        },
+        {
+          "name": "Mantine Select Stepper",
+          "url": "https://gfazioli.github.io/mantine-select-stepper",
+          "releases": 29,
+          "first": "0.9.1",
+          "last": "3.0.23"
+        },
+        {
+          "name": "Mantine QRCode",
+          "url": "https://gfazioli.github.io/mantine-qr-code/",
+          "releases": 28,
+          "first": "1.0.0",
+          "last": "2.3.1"
+        },
+        {
+          "name": "Mantine Video",
+          "url": "https://gfazioli.github.io/mantine-video/",
+          "releases": 26,
+          "first": "1.0.0",
+          "last": "1.2.17"
+        },
+        {
+          "name": "Mantine Audio",
+          "url": "https://gfazioli.github.io/mantine-audio/",
+          "releases": 25,
+          "first": "1.0.0",
+          "last": "1.1.17"
+        },
+        {
+          "name": "Mantine Lens Select",
+          "url": "https://gfazioli.github.io/mantine-lens-select/",
+          "releases": 25,
+          "first": "1.0.0",
+          "last": "1.0.24"
+        },
+        {
+          "name": "Mantine Book",
+          "url": "https://gfazioli.github.io/mantine-book/",
+          "releases": 22,
+          "first": "1.0.0",
+          "last": "1.0.21"
+        },
+        {
+          "name": "Mantine Wallet",
+          "url": "https://gfazioli.github.io/mantine-wallet/",
+          "releases": 3,
+          "first": "1.0.0",
+          "last": "1.0.2"
+        },
+        {
+          "name": "Mantine Cover Flow",
+          "url": "https://gfazioli.github.io/mantine-cover-flow/",
+          "releases": 2,
+          "first": "1.0.0",
+          "last": "1.0.1"
+        },
+        {
+          "name": "Mantine Device",
+          "url": "https://gfazioli.github.io/mantine-device/",
+          "releases": 2,
+          "first": "1.0.0",
+          "last": "1.0.1"
+        },
+        {
+          "name": "Mantine Dynamic Island",
+          "url": "https://gfazioli.github.io/mantine-dynamic-island/",
+          "releases": 2,
+          "first": "1.0.0",
+          "last": "1.0.1"
+        },
+        {
+          "name": "Mantine Glass",
+          "url": "https://gfazioli.github.io/mantine-glass/",
+          "releases": 2,
+          "first": "1.0.0",
+          "last": "1.0.1"
+        },
+        {
+          "name": "Mantine Orb",
+          "url": "https://gfazioli.github.io/mantine-orb/",
+          "releases": 2,
+          "first": "1.0.0",
+          "last": "1.0.1"
+        },
+        {
+          "name": "Mantine Scheme Transition",
+          "url": "https://gfazioli.github.io/mantine-scheme-transition/",
+          "releases": 2,
+          "first": "1.0.0",
+          "last": "1.0.1"
+        },
+        {
+          "name": "Mantine Dot Map",
+          "url": "https://gfazioli.github.io/mantine-dot-map/",
+          "releases": 1,
+          "first": "1.0.0",
+          "last": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "title": "React Components",
+      "titleIt": "Componenti React",
+      "projects": [
+        {
+          "name": "react-amiga-guru-meditation",
+          "url": "https://gfazioli.github.io/react-amiga-guru-meditation/",
+          "releases": 5,
+          "first": "v4.0.0",
+          "last": "v4.1.1"
+        },
+        {
+          "name": "react-toggle-component",
+          "url": "https://gfazioli.github.io/react-toggle/",
+          "releases": 2,
+          "first": "v4.0.0",
+          "last": "v4.0.1"
+        },
+        {
+          "name": "@gfazioli/react-flip",
+          "url": "https://gfazioli.github.io/react-flip/",
+          "releases": 2,
+          "first": "v1.0.0",
+          "last": "v1.0.1"
+        },
+        {
+          "name": "@gfazioli/react-tilt",
+          "url": "https://gfazioli.github.io/react-tilt/",
+          "releases": 2,
+          "first": "v1.0.0",
+          "last": "v1.0.1"
+        }
+      ]
+    },
+    {
+      "id": "templates",
+      "title": "Templates",
+      "titleIt": "Template",
+      "projects": [
+        {
+          "name": "Mantine NextJS App Router + Nextra Template",
+          "url": "https://next-app-nextra-template.vercel.app/",
+          "releases": 48,
+          "first": "3.0.9",
+          "last": "v6.0.37"
+        },
+        {
+          "name": "Mantine NextJS App Router + Fumadocs Template",
+          "url": "https://next-app-fumadocs-template.vercel.app/",
+          "releases": 33,
+          "first": "v1.0.0",
+          "last": "v1.0.32"
+        },
+        {
+          "name": "Mantine NextJS App Router + Docs Template",
+          "url": "https://next-app-mantine-docs-template.vercel.app/",
+          "releases": 10,
+          "first": "v0.1.0",
+          "last": "v1.0.8"
+        }
+      ]
+    },
+    {
+      "id": "wordpress",
+      "title": "WordPress Plugins",
+      "titleIt": "Plugin WordPress",
+      "projects": [
+        {
+          "name": "Feed Scroll Reader",
+          "url": "https://wordpress.org/plugins/flash-feed-scroll-reader/",
+          "releases": 4,
+          "first": "v2.0.0",
+          "last": "v2.1.1"
+        },
+        {
+          "name": "WP Choose Your Theme",
+          "url": "https://wordpress.org/plugins/wp-chooseyourtheme/",
+          "releases": 3,
+          "first": "v1.0.0",
+          "last": "v1.1.1"
+        },
+        {
+          "name": "Add Browser Search",
+          "url": "https://wordpress.org/plugins/add-browser-search/",
+          "releases": 2,
+          "first": "v2.0.0",
+          "last": "v2.0.1"
+        }
+      ]
+    }
+  ]
+}

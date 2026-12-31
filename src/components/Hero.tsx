@@ -8,9 +8,10 @@ import {
   Title,
   Tooltip,
 } from "@mantine/core";
-import { IconBrandGithub, IconCoffee, IconRocket } from "@tabler/icons-react";
+import { IconArrowRight, IconBrandGithub, IconCoffee, IconRocket } from "@tabler/icons-react";
 import Image from "next/image";
 import type { Dictionary, Lang } from "@/lib/i18n/dictionaries";
+import { YEAR_COPY, YEAR_PATHS } from "@/lib/year";
 import { DONATE_URL } from "./CoffeeButton";
 import { DiscordButton } from "./DiscordButton";
 import { HeroStats } from "./HeroStats";
@@ -90,6 +91,11 @@ export function Hero({ lang, dict }: HeroProps) {
             <Text size="xl" maw={620} className="hero-subtitle">
               {dict.hero.subtitle}
             </Text>
+            {/* Hidden outside December 2026 and January 2027 (src/lib/season.ts) */}
+            <a href={YEAR_PATHS[lang]} className="review-link">
+              {YEAR_COPY[lang].title}
+              <IconArrowRight size={16} aria-hidden />
+            </a>
             <Group>
               <Button
                 size="lg"

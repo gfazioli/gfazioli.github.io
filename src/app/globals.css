@@ -161,6 +161,37 @@ body[data-crt="on"]::before {
     inset 0 1px 0 rgba(255, 255, 255, 0.07);
 }
 
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 24px;
+  margin: 0;
+}
+
+/* The label comes first for a screen reader, the number first for the eye */
+.stat-grid > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.stat-grid dt {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--mantine-color-dimmed);
+}
+
+.stat-grid dd {
+  margin: 0;
+  font-family: var(--font-geist-mono);
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
 /* "Live" indicator — a teal dot with a soft ping */
 .live-dot {
   position: relative;
@@ -209,7 +240,8 @@ body[data-crt="on"]::before {
 }
 
 /* A warm, slightly translucent surface: the studio light glows through */
-.project-card {
+.project-card,
+.year-tile {
   background: linear-gradient(180deg, rgba(50, 38, 33, 0.82), rgba(30, 23, 20, 0.92));
   border-color: rgba(255, 214, 186, 0.09);
 }
@@ -1402,5 +1434,162 @@ html[data-season="christmas"] {
   100% {
     opacity: 0;
     transform: translate3d(var(--drift), 100cqh, 0);
+  }
+}
+
+/* ── The year in review (/2026/) ────────────────────────────────────── */
+/* The home page's link to it: hidden until the inline script in
+   src/lib/season.ts sets `data-review`, in December 2026 and January 2027. */
+.review-link {
+  display: none;
+  align-self: flex-start;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px 7px 16px;
+  border: 1px solid rgba(255, 159, 28, 0.45);
+  border-radius: 9999px;
+  background: rgba(255, 140, 0, 0.12);
+  color: #ffd8a8;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+html[data-review="2026"] .review-link {
+  display: inline-flex;
+}
+
+.review-link:hover,
+.review-link:focus-visible {
+  border-color: #ff9f1c;
+  background: rgba(255, 140, 0, 0.22);
+}
+
+.year-card,
+.year-film {
+  display: block;
+  position: relative;
+  max-width: 880px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 214, 186, 0.12);
+  border-radius: 16px;
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8);
+  transition: border-color 220ms ease;
+}
+
+.year-card:hover,
+.year-card:focus-visible,
+.year-film:hover,
+.year-film:focus-visible {
+  border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.year-card img,
+.year-film img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Top right, the poster's one empty corner: the calendar fills the bottom */
+.year-film__cta {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 9999px;
+  background: rgba(20, 12, 8, 0.86);
+  color: #fff8f1;
+  font-weight: 600;
+}
+
+.year-group__count {
+  font-family: var(--font-geist-mono);
+  color: var(--accent);
+}
+
+.year-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.year-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 100%;
+  padding: 14px 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  color: var(--mantine-color-text);
+  text-decoration: none;
+  transition: border-color 220ms ease;
+}
+
+.year-tile:hover,
+.year-tile:focus-visible {
+  border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.year-tile__figure {
+  font-size: 13px;
+  color: var(--mantine-color-dimmed);
+}
+
+.year-tile__figure strong {
+  font-family: var(--font-geist-mono);
+  font-size: 26px;
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.year-tile__name {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.year-tile__detail {
+  font-size: 13px;
+  color: var(--mantine-color-dimmed);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  /* A bar under the poster: on it, the label would cover the year */
+  .year-film__cta {
+    position: static;
+    display: flex;
+    justify-content: center;
+    border-radius: 0;
+  }
+
+  .year-tiles {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .year-tile {
+    padding: 12px;
+  }
+
+  /* Beside a long name the "New" label takes a line of its own */
+  .year-tile__name {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 4px 8px;
+    overflow-wrap: anywhere;
   }
 }

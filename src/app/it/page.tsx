@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { HomePage } from "@/components/HomePage";
 import { JsonLd } from "@/components/JsonLd";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { SITE_DESCRIPTION, SITE_TITLE } from "@/lib/seo";
+import { SITE_DESCRIPTION, SITE_TITLE, buildJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: SITE_TITLE.it },
@@ -36,7 +36,7 @@ export default function Page() {
   const dict = getDictionary("it");
   return (
     <>
-      <JsonLd lang="it" />
+      <JsonLd data={buildJsonLd("it")} />
       <HomePage lang="it" dict={dict} />
     </>
   );

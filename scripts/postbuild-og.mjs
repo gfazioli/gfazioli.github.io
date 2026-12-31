@@ -2,54 +2,32 @@
 /**
  * GitHub Pages serves files without extension as `application/octet-stream`,
  * which strict OG validators (X.com, Bluesky, …) reject. Next.js generates
- * the OG image at `out/opengraph-image` (no extension), so we rename to
- * `.png` and patch every emitted HTML file to reference the new URL.
+ * each route's OG image as `opengraph-image` (no extension), in `out/` and in
+ * `out/2026/`, so we rename them to `.png` and patch every emitted HTML file
+ * to reference the new URLs.
  */
 
-import { readdir, readFile, rename, stat, writeFile } from "node:fs/promises";
-import { join } from "node:path";
+import { readFile, rename, writeFile } from "node:fs/promises";
+import { dirname, join } from "node:path";
+import { walk } from "./walk.mjs";
 
 const OUT = "out";
 const SRC_NAME = "opengraph-image";
 const DST_NAME = "opengraph-image.png";
 
-async function walkHtml(dir) {
-  const entries = await readdir(dir, { withFileTypes: true });
-  const files = [];
-  for (const e of entries) {
-    const full = join(dir, e.name);
-    if (e.isDirectory()) files.push(...(await walkHtml(full)));
-    else if (e.name.endsWith(".html")) files.push(full);
-  }
-  return files;
-}
-
-async function exists(path) {
-  try {
-    await stat(path);
-    return true;
-  } catch {
-    return false;
-  }
-}
-
 async function main() {
-  const src = join(OUT, SRC_NAME);
-  const dst = join(OUT, DST_NAME);
-
-  if (!(await exists(src))) {
-    console.log(`[postbuild-og] ${src} not found — skipping.`);
+  const images = await walk(OUT, (name) => name === SRC_NAME);
+  if (!images.length) {
+    console.log(`[postbuild-og] no ${SRC_NAME} in ${OUT} — skipping.`);
     return;
   }
-
-  if (await exists(dst)) {
-    console.log(`[postbuild-og] ${dst} already exists — overwriting.`);
+  for (const src of images) {
+    const dst = join(dirname(src), DST_NAME);
+    await rename(src, dst);
+    console.log(`[postbuild-og] Renamed ${src} → ${dst}`);
   }
 
-  await rename(src, dst);
-  console.log(`[postbuild-og] Renamed ${src} → ${dst}`);
-
-  const htmlFiles = await walkHtml(OUT);
+  const htmlFiles = await walk(OUT, (name) => name.endsWith(".html"));
   let patched = 0;
   for (const file of htmlFiles) {
     const content = await readFile(file, "utf8");

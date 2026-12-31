@@ -7,23 +7,30 @@
  * `try` swallows the ReferenceError and the decorations silently never come
  * on. This runs the script found in out/index.html against a stub page, on
  * both sides of each edge of the season and with both overrides, and fails
- * the build on any wrong answer.
+ * the build on any wrong answer. The same script switches the home page's link
+ * to /2026/, checked here at the edges of its two months.
  */
 import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 
 const FILE = "out/index.html";
 
-// [local date and time, query string, whether the season is on]
+// [local date and time, query string, whether the season is on, and the link]
 const CASES = [
-  ["2026-11-17T23:59:59", "", false],
-  ["2026-11-18T00:00:00", "", true],
-  ["2026-12-25T12:00:00", "", true],
-  ["2027-01-06T23:59:59", "", true],
-  ["2027-01-07T00:00:00", "", false],
-  ["2026-07-01T12:00:00", "?season=christmas", true],
-  ["2026-12-25T12:00:00", "?season=none", false],
-  ["2026-12-25T12:00:00", "?season=typo", true],
+  ["2026-11-17T23:59:59", "", false, false],
+  ["2026-11-18T00:00:00", "", true, false],
+  ["2026-11-30T23:59:59", "", true, false],
+  ["2026-12-01T00:00:00", "", true, true],
+  ["2026-12-25T12:00:00", "", true, true],
+  ["2027-01-06T23:59:59", "", true, true],
+  ["2027-01-07T00:00:00", "", false, true],
+  ["2027-01-31T23:59:59", "", false, true],
+  ["2027-02-01T00:00:00", "", false, false],
+  ["2027-12-25T12:00:00", "", true, false],
+  ["2026-01-15T12:00:00", "", false, false],
+  ["2026-07-01T12:00:00", "?season=christmas", true, false],
+  ["2026-12-25T12:00:00", "?season=none", false, true],
+  ["2026-12-25T12:00:00", "?season=typo", true, true],
 ];
 
 async function main() {
@@ -37,8 +44,8 @@ async function main() {
     throw new Error(`expected exactly one season script in ${FILE}, found ${scripts.length}`);
   }
 
-  const wrong = CASES.filter(([iso, search, want]) => {
-    let season = null;
+  const wrong = CASES.filter(([iso, search, wantSeason, wantReview]) => {
+    const set = {};
     class StubDate extends Date {
       constructor(...args) {
         super(...(args.length ? args : [iso]));
@@ -49,14 +56,17 @@ async function main() {
       document: {
         documentElement: {
           setAttribute: (name, value) => {
-            if (name === "data-season") season = value;
+            set[name] = value;
           },
         },
       },
       URLSearchParams,
       Date: StubDate,
     });
-    return (season === "christmas") !== want;
+    return (
+      (set["data-season"] === "christmas") !== wantSeason ||
+      (set["data-review"] === "2026") !== wantReview
+    );
   });
 
   if (wrong.length) {

@@ -8,7 +8,8 @@
     "postbuild": "node scripts/postbuild-og.mjs && node scripts/postbuild-lang.mjs && node scripts/postbuild-season.mjs",
     "start": "next start",
     "lint": "eslint",
-    "fetch:github": "node scripts/fetch-github.mjs"
+    "fetch:github": "node scripts/fetch-github.mjs",
+    "fetch:year": "node scripts/fetch-year.mjs"
   },
   "dependencies": {
     "@mantine/core": "^9.1.0",

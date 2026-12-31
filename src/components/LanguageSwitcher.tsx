@@ -90,9 +90,11 @@ function takePlace(): SavedPlace | null {
 
 interface LanguageSwitcherProps {
   current: Lang;
+  /** The page on screen, in each language */
+  paths: Record<Lang, string>;
 }
 
-export function LanguageSwitcher({ current }: LanguageSwitcherProps) {
+export function LanguageSwitcher({ current, paths }: LanguageSwitcherProps) {
   useEffect(() => {
     const place = takePlace();
     if (!place || place.to !== current) return;
@@ -200,7 +202,7 @@ export function LanguageSwitcher({ current }: LanguageSwitcherProps) {
     <Group gap={4}>
       <Button
         component={Link}
-        href="/"
+        href={paths.en}
         scroll={false}
         prefetch={current === "en" ? false : undefined}
         variant={current === "en" ? "filled" : "subtle"}
@@ -211,7 +213,7 @@ export function LanguageSwitcher({ current }: LanguageSwitcherProps) {
       </Button>
       <Button
         component={Link}
-        href="/it/"
+        href={paths.it}
         scroll={false}
         prefetch={current === "it" ? false : undefined}
         variant={current === "it" ? "filled" : "subtle"}

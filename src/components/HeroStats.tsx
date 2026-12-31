@@ -1,6 +1,7 @@
 import { Anchor, Badge, Group, Text } from "@mantine/core";
-import type { Dictionary, Lang } from "@/lib/i18n/dictionaries";
+import { LOCALE, type Dictionary, type Lang } from "@/lib/i18n/dictionaries";
 import { projects } from "@/lib/projects";
+import { StatGrid } from "./StatGrid";
 
 interface HeroStatsProps {
   lang: Lang;
@@ -39,7 +40,7 @@ function collect() {
 
 export function HeroStats({ lang, dict }: HeroStatsProps) {
   const { stars, releases } = collect();
-  const locale = lang === "it" ? "it-IT" : "en-US";
+  const locale = LOCALE[lang];
   const fmt = (n: number) => n.toLocaleString(locale);
   const shortDate = new Intl.DateTimeFormat(locale, { day: "numeric", month: "short" });
 
@@ -60,18 +61,7 @@ export function HeroStats({ lang, dict }: HeroStatsProps) {
 
   return (
     <div className="hero-stats w-full rounded-2xl p-6 md:w-[320px]">
-      <div className="grid grid-cols-2 gap-x-6 gap-y-5">
-        {stats.map((s) => (
-          <div key={s.label}>
-            <Text fz={34} fw={800} lh={1} ff="monospace" className="tabular-nums">
-              {s.value}
-            </Text>
-            <Text fz="xs" c="dimmed" tt="uppercase" lts={1} mt={6}>
-              {s.label}
-            </Text>
-          </div>
-        ))}
-      </div>
+      <StatGrid stats={stats} />
 
       {shown.length > 0 ? (
         <div className="mt-6 border-t border-white/10 pt-5">
