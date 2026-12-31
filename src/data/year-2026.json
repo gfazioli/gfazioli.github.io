@@ -29,9 +29,9 @@
         {
           "name": "Amiga Assembly Library",
           "url": "https://amiga-assembly-library.vercel.app/",
-          "releases": 23,
+          "releases": 24,
           "first": "v6.0.0",
-          "last": "v6.0.22"
+          "last": "v6.0.23"
         }
       ]
     },
@@ -106,9 +106,9 @@
         {
           "name": "Mantine Split Pane",
           "url": "https://gfazioli.github.io/mantine-split-pane/",
-          "releases": 44,
+          "releases": 45,
           "first": "2.5.7",
-          "last": "4.3.0"
+          "last": "4.3.1"
         },
         {
           "name": "Mantine Window",
@@ -120,23 +120,30 @@
         {
           "name": "Mantine Flip",
           "url": "https://gfazioli.github.io/mantine-flip/",
-          "releases": 41,
+          "releases": 42,
           "first": "2.5.8",
-          "last": "4.1.1"
+          "last": "4.1.2"
         },
         {
           "name": "Mantine Led",
           "url": "https://gfazioli.github.io/mantine-led/",
-          "releases": 41,
+          "releases": 42,
           "first": "0.9.1",
-          "last": "4.0.27"
+          "last": "4.0.28"
         },
         {
           "name": "Mantine Border Animate",
           "url": "https://gfazioli.github.io/mantine-border-animate/",
-          "releases": 39,
+          "releases": 40,
           "first": "0.3.3",
-          "last": "3.3.0"
+          "last": "3.3.1"
+        },
+        {
+          "name": "Mantine Clock",
+          "url": "https://gfazioli.github.io/mantine-clock/",
+          "releases": 39,
+          "first": "2.1.12",
+          "last": "4.3.1"
         },
         {
           "name": "Mantine Json Tree",
@@ -146,25 +153,32 @@
           "last": "3.7.12"
         },
         {
-          "name": "Mantine Clock",
-          "url": "https://gfazioli.github.io/mantine-clock/",
-          "releases": 38,
-          "first": "2.1.12",
-          "last": "4.3.0"
-        },
-        {
           "name": "Mantine Onboarding Tour",
           "url": "https://gfazioli.github.io/mantine-onboarding-tour/",
-          "releases": 37,
+          "releases": 38,
           "first": "2.6.6",
-          "last": "4.2.1"
+          "last": "4.2.2"
         },
         {
           "name": "Mantine Text Animate",
           "url": "https://gfazioli.github.io/mantine-text-animate/",
-          "releases": 37,
+          "releases": 38,
           "first": "2.3.10",
-          "last": "4.1.1"
+          "last": "4.1.2"
+        },
+        {
+          "name": "Mantine Marquee",
+          "url": "https://gfazioli.github.io/mantine-marquee/",
+          "releases": 37,
+          "first": "2.6.10",
+          "last": "5.0.15"
+        },
+        {
+          "name": "Mantine Parallax",
+          "url": "https://gfazioli.github.io/mantine-parallax/",
+          "releases": 37,
+          "first": "2.5.12",
+          "last": "4.1.3"
         },
         {
           "name": "Mantine List View Table",
@@ -172,20 +186,6 @@
           "releases": 36,
           "first": "1.1.10",
           "last": "4.2.1"
-        },
-        {
-          "name": "Mantine Marquee",
-          "url": "https://gfazioli.github.io/mantine-marquee/",
-          "releases": 36,
-          "first": "2.6.10",
-          "last": "5.0.14"
-        },
-        {
-          "name": "Mantine Parallax",
-          "url": "https://gfazioli.github.io/mantine-parallax/",
-          "releases": 36,
-          "first": "2.5.12",
-          "last": "4.1.2"
         },
         {
           "name": "Mantine Spinner",
@@ -204,30 +204,37 @@
         {
           "name": "Mantine Compare",
           "url": "https://gfazioli.github.io/mantine-compare/",
-          "releases": 32,
+          "releases": 33,
           "first": "0.5.1",
-          "last": "2.0.1"
+          "last": "2.0.2"
         },
         {
           "name": "Mantine Picker",
           "url": "https://gfazioli.github.io/mantine-picker/",
-          "releases": 32,
+          "releases": 33,
           "first": "2.3.10",
-          "last": "3.2.1"
+          "last": "3.2.2"
         },
         {
           "name": "Mantine Rings Progress",
           "url": "https://gfazioli.github.io/mantine-rings-progress/",
-          "releases": 32,
+          "releases": 33,
           "first": "2.3.9",
-          "last": "4.2.0"
+          "last": "4.2.1"
         },
         {
           "name": "Mantine Scene",
           "url": "https://gfazioli.github.io/mantine-scene/",
-          "releases": 31,
+          "releases": 32,
           "first": "1.0.0",
-          "last": "2.3.0"
+          "last": "2.3.1"
+        },
+        {
+          "name": "Mantine Depth Select",
+          "url": "https://gfazioli.github.io/mantine-depth-select/",
+          "releases": 30,
+          "first": "1.0.0",
+          "last": "2.2.1"
         },
         {
           "name": "Mantine Reflection",
@@ -237,11 +244,11 @@
           "last": "3.0.24"
         },
         {
-          "name": "Mantine Depth Select",
-          "url": "https://gfazioli.github.io/mantine-depth-select/",
+          "name": "Mantine QRCode",
+          "url": "https://gfazioli.github.io/mantine-qr-code/",
           "releases": 29,
           "first": "1.0.0",
-          "last": "2.2.0"
+          "last": "2.3.2"
         },
         {
           "name": "Mantine Select Stepper",
@@ -251,25 +258,18 @@
           "last": "3.0.23"
         },
         {
-          "name": "Mantine QRCode",
-          "url": "https://gfazioli.github.io/mantine-qr-code/",
-          "releases": 28,
-          "first": "1.0.0",
-          "last": "2.3.1"
-        },
-        {
           "name": "Mantine Video",
           "url": "https://gfazioli.github.io/mantine-video/",
-          "releases": 26,
+          "releases": 27,
           "first": "1.0.0",
-          "last": "1.2.17"
+          "last": "1.2.18"
         },
         {
           "name": "Mantine Audio",
           "url": "https://gfazioli.github.io/mantine-audio/",
-          "releases": 25,
+          "releases": 26,
           "first": "1.0.0",
-          "last": "1.1.17"
+          "last": "1.1.18"
         },
         {
           "name": "Mantine Lens Select",
@@ -288,58 +288,58 @@
         {
           "name": "Mantine Wallet",
           "url": "https://gfazioli.github.io/mantine-wallet/",
+          "releases": 4,
+          "first": "1.0.0",
+          "last": "1.0.3"
+        },
+        {
+          "name": "Mantine Cover Flow",
+          "url": "https://gfazioli.github.io/mantine-cover-flow/",
           "releases": 3,
           "first": "1.0.0",
           "last": "1.0.2"
         },
         {
-          "name": "Mantine Cover Flow",
-          "url": "https://gfazioli.github.io/mantine-cover-flow/",
-          "releases": 2,
-          "first": "1.0.0",
-          "last": "1.0.1"
-        },
-        {
           "name": "Mantine Device",
           "url": "https://gfazioli.github.io/mantine-device/",
-          "releases": 2,
+          "releases": 3,
           "first": "1.0.0",
-          "last": "1.0.1"
+          "last": "1.0.2"
         },
         {
           "name": "Mantine Dynamic Island",
           "url": "https://gfazioli.github.io/mantine-dynamic-island/",
-          "releases": 2,
+          "releases": 3,
           "first": "1.0.0",
-          "last": "1.0.1"
+          "last": "1.0.2"
         },
         {
           "name": "Mantine Glass",
           "url": "https://gfazioli.github.io/mantine-glass/",
-          "releases": 2,
+          "releases": 3,
           "first": "1.0.0",
-          "last": "1.0.1"
+          "last": "1.0.2"
         },
         {
           "name": "Mantine Orb",
           "url": "https://gfazioli.github.io/mantine-orb/",
-          "releases": 2,
+          "releases": 3,
           "first": "1.0.0",
-          "last": "1.0.1"
+          "last": "1.0.2"
         },
         {
           "name": "Mantine Scheme Transition",
           "url": "https://gfazioli.github.io/mantine-scheme-transition/",
-          "releases": 2,
+          "releases": 3,
           "first": "1.0.0",
-          "last": "1.0.1"
+          "last": "1.0.2"
         },
         {
           "name": "Mantine Dot Map",
           "url": "https://gfazioli.github.io/mantine-dot-map/",
-          "releases": 1,
+          "releases": 2,
           "first": "1.0.0",
-          "last": "1.0.0"
+          "last": "1.0.1"
         }
       ]
     },
@@ -386,23 +386,23 @@
         {
           "name": "Mantine NextJS App Router + Nextra Template",
           "url": "https://next-app-nextra-template.vercel.app/",
-          "releases": 48,
+          "releases": 49,
           "first": "3.0.9",
-          "last": "v6.0.37"
+          "last": "v6.0.38"
         },
         {
           "name": "Mantine NextJS App Router + Fumadocs Template",
           "url": "https://next-app-fumadocs-template.vercel.app/",
-          "releases": 33,
+          "releases": 34,
           "first": "v1.0.0",
-          "last": "v1.0.32"
+          "last": "v1.0.33"
         },
         {
           "name": "Mantine NextJS App Router + Docs Template",
           "url": "https://next-app-mantine-docs-template.vercel.app/",
-          "releases": 10,
+          "releases": 11,
           "first": "v0.1.0",
-          "last": "v1.0.8"
+          "last": "v1.0.9"
         }
       ]
     },
