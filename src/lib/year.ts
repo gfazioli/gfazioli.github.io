@@ -101,6 +101,7 @@ export const RAYCAST_2026: { name: string; url: string; day: string; isNew: bool
   { name: "Dev Cache Cleaner", url: "https://www.raycast.com/Undolog/dev-cache-cleaner", day: "2026-05-12", isNew: true },
   { name: "Glancecard", url: "https://www.raycast.com/Undolog/glancecard", day: "2026-12-02", isNew: true },
   { name: "Lancetta", url: "https://www.raycast.com/Undolog/lancetta", day: "2026-12-03", isNew: true },
+  { name: "Netfox", url: "https://www.raycast.com/Undolog/netfox", day: "2026-12-30", isNew: true },
   { name: "WP Bones", url: "https://www.raycast.com/Undolog/wp-bones", day: "2026-11-17", isNew: false },
   { name: "Sync Folders", url: "https://www.raycast.com/Undolog/sync-folders", day: "2026-12-11", isNew: false },
 ];
