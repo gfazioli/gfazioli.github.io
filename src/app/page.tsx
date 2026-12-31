@@ -3,7 +3,7 @@ import { HomePage } from "@/components/HomePage";
 import { JsonLd } from "@/components/JsonLd";
 import { LanguageDetector } from "@/components/LanguageDetector";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { SITE_DESCRIPTION, SITE_TITLE } from "@/lib/seo";
+import { SITE_DESCRIPTION, SITE_TITLE, buildJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: SITE_TITLE.en },
@@ -25,7 +25,7 @@ export default function Page() {
   const dict = getDictionary("en");
   return (
     <>
-      <JsonLd lang="en" />
+      <JsonLd data={buildJsonLd("en")} />
       <LanguageDetector />
       <HomePage lang="en" dict={dict} />
     </>

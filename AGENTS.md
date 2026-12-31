@@ -17,6 +17,7 @@ repos, which are Mantine-only — don't "fix" it), TypeScript 5, ESLint.
 |---------|---------|
 | `npm run dev` | Next.js dev server |
 | `npm run build` | Production build; `postbuild` then runs `scripts/postbuild-og.mjs` |
+| `npm run fetch:year` | Regenerate the /2026/ page's data, until the year is over |
 | `npm run fetch:github` | Regenerate `src/data/projects.json` + download covers into `public/og/` |
 | `npm run lint` | ESLint |
 
@@ -179,6 +180,21 @@ the `view()` scroller and the cards never appear).
   left edge because a phone leaves 16 px beside the hero's logo.
 - **Finite motion only**: the lights twinkle for 12 s, the snow falls for about a minute, then the
   page is as still as without them.
+
+### The year in review, /2026/ (2026-12-31)
+
+- **Its data is generated too**: `scripts/fetch-year.mjs` writes `src/data/year-2026.json` and
+  `public/2026/year-card.svg` after every daily `fetch:github`, and stops by itself. The run that
+  finds `year-2026-dark.svg` in the profile repository, glancecard's card of the finished year,
+  takes the last count and marks the data `final`; later runs touch nothing. `YEAR_CARD_BASE` points
+  it at other cards, to rehearse that.
+- **By hand in `src/lib/year.ts`**: the products born in 2026 (a first GitHub Release does not mean a
+  new product), the versions of Bannerize and Scotty, which are on WordPress.org only, and the
+  Raycast extensions, whose Store has dates and no releases.
+- **The home page's link** shows in December 2026 and January 2027: the inline script of
+  `src/lib/season.ts` sets `html[data-review]`, and `postbuild-season.mjs` checks its edges.
+- **Every route with its own `opengraph-image`** gets the `.png` name from `postbuild-og.mjs`; a
+  translation of it (`/it/2026/`) must name that image itself.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

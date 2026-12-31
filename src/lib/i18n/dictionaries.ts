@@ -1,5 +1,8 @@
 export type Lang = "en" | "it";
 
+/** For numbers and dates, and for `inLanguage` in the structured data. */
+export const LOCALE: Record<Lang, string> = { en: "en-US", it: "it-IT" };
+
 export interface Dictionary {
   nav: {
     projects: string;

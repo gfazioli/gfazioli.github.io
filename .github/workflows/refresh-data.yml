@@ -39,10 +39,24 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run fetch:github
 
+      # The /2026/ page's numbers, until the year is over. It writes nothing
+      # when it fails, and must not hold back the day's refresh.
+      - name: Fetch the year in review
+        id: year
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch:year
+
+      # A warning, not a failed run: the deploy below depends on this job
+      - name: Report a failed year in review
+        if: steps.year.outcome == 'failure'
+        run: echo "::warning title=/2026/ not refreshed::npm run fetch:year failed, the page keeps its previous numbers."
+
       - name: Commit if changed
         id: commit
         run: |
-          git add src/data/projects.json public/og
+          git add src/data/projects.json public/og src/data/year-2026.json public/2026
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No changes to project data — skipping deploy."

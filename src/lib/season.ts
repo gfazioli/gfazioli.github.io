@@ -18,16 +18,29 @@ export function isChristmas(month: number, day: number): boolean {
   return (month === 11 && day >= 18) || month === 12 || (month === 1 && day <= 6);
 }
 
+/** Whether the home page links to the 2026 review: December 2026 and January 2027. */
+export function isReviewFresh(year: number, month: number): boolean {
+  return (year === 2026 && month === 12) || (year === 2027 && month === 1);
+}
+
 /**
- * Sets `data-season="christmas"` on `<html>` while the season is on; the CSS
- * hangs every decoration on that attribute. It runs as an inline script in
- * `<head>`, before the first paint, so it is serialised with `toString()` and
- * must not reach for anything outside its own body and its argument.
+ * Sets `data-season="christmas"` on `<html>` while the season is on, and
+ * `data-review="2026"` while the year in review is fresh; the CSS hangs every
+ * decoration, and the link to /2026/, on those attributes. It runs as an inline
+ * script in `<head>`, before the first paint, so it is serialised with
+ * `toString()` and must not reach for anything outside its own body and its
+ * arguments.
  */
-function applySeason(inSeason: (month: number, day: number) => boolean) {
+function applySeason(
+  inSeason: (month: number, day: number) => boolean,
+  reviewFresh: (year: number, month: number) => boolean
+) {
   try {
     const override = new URLSearchParams(window.location.search).get("season");
     const now = new Date();
+    if (reviewFresh(now.getFullYear(), now.getMonth() + 1)) {
+      document.documentElement.setAttribute("data-review", "2026");
+    }
     const on =
       override === "christmas" ||
       (override !== "none" && inSeason(now.getMonth() + 1, now.getDate()));
@@ -37,4 +50,4 @@ function applySeason(inSeason: (month: number, day: number) => boolean) {
   }
 }
 
-export const SEASON_SCRIPT = `(${applySeason.toString()})(${isChristmas.toString()})`;
+export const SEASON_SCRIPT = `(${applySeason.toString()})(${isChristmas.toString()}, ${isReviewFresh.toString()})`;
