@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2026-12-31T15:21:27.337Z",
+  "fetchedAt": "2027-01-01T06:21:15.214Z",
   "sectionCount": 9,
   "projectCount": 77,
   "sections": [
@@ -971,7 +971,7 @@
             "fullName": "gfazioli/mantine-list-view-table",
             "url": "https://github.com/gfazioli/mantine-list-view-table",
             "stars": 23,
-            "forks": 0,
+            "forks": 1,
             "topics": [
               "column-reorder",
               "column-resize",
