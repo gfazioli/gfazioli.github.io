@@ -1,8 +1,8 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2027-01-01T08:49:18.426Z",
+  "fetchedAt": "2027-01-01T12:09:07.527Z",
   "sectionCount": 9,
-  "projectCount": 77,
+  "projectCount": 78,
   "sections": [
     {
       "id": "core",
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-31T12:22:11Z",
+            "pushedAt": "2027-01-01T09:09:23Z",
             "release": {
               "tag": "v0.86.2",
               "publishedAt": "2026-12-30T19:03:10Z",
@@ -2173,6 +2173,13 @@
           "description": "With the free Netfox app: who is on your network, what is new, which ports are open and what your Mac exposes, with a menu bar for new devices",
           "external": true,
           "ogImage": "/og/raycast-netfox.webp"
+        },
+        {
+          "displayName": "FinderGit",
+          "url": "https://www.raycast.com/Undolog/findergit",
+          "description": "With the free FinderGit app: which of your Git repositories have something to commit, push or pull, their checks on GitHub, and a count of them in the menu bar",
+          "external": true,
+          "ogImage": "/og/raycast-findergit.webp"
         },
         {
           "displayName": "Apple Photos",
