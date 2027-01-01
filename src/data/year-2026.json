@@ -1,16 +1,16 @@
 {
   "year": 2026,
-  "final": false,
+  "final": true,
   "through": "2026-12-31",
   "card": {
     "width": 880,
     "height": 1042,
-    "contributions": 30567,
-    "commits": 11058,
-    "pullRequests": 2879,
-    "releases": 1429,
+    "contributions": 30886,
+    "commits": 11196,
+    "pullRequests": 2954,
+    "releases": 1459,
     "stars": 406,
-    "activeDays": 326,
+    "activeDays": 327,
     "streak": 67
   },
   "groups": [
