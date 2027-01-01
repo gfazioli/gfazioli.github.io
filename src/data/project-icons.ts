@@ -17,6 +17,7 @@ export const PROJECT_ICONS: Record<string, string> = {
   "https://www.raycast.com/Undolog/glancecard": "/raycast/glancecard.png",
   "https://www.raycast.com/Undolog/lancetta": "/raycast/lancetta.png",
   "https://www.raycast.com/Undolog/netfox": "/raycast/netfox.png",
+  "https://www.raycast.com/Undolog/findergit": "/raycast/findergit.png",
   "https://www.raycast.com/wesbaker/apple-photos": "/raycast/apple-photos.png",
   "https://www.raycast.com/raycast/github": "/raycast/github.png",
   "https://www.raycast.com/timothy_boye/open-folders": "/raycast/open-folders.png",
