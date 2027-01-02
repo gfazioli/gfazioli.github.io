@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2027-01-01T12:09:07.527Z",
+  "fetchedAt": "2027-01-02T06:17:51.191Z",
   "sectionCount": 9,
   "projectCount": 78,
   "sections": [
@@ -120,7 +120,7 @@
               "sparkle"
             ],
             "language": "Swift",
-            "pushedAt": "2027-01-01T09:09:23Z",
+            "pushedAt": "2027-01-01T22:52:52Z",
             "release": {
               "tag": "v0.86.2",
               "publishedAt": "2026-12-30T19:03:10Z",
@@ -197,7 +197,7 @@
               "codex"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-31T12:22:23Z",
+            "pushedAt": "2027-01-01T22:54:09Z",
             "release": {
               "tag": "v0.76.1",
               "publishedAt": "2026-12-30T11:16:33Z",
@@ -226,7 +226,7 @@
               "wifi"
             ],
             "language": "Swift",
-            "pushedAt": "2026-12-31T12:22:17Z",
+            "pushedAt": "2027-01-01T22:54:07Z",
             "release": {
               "tag": "v0.65.0",
               "publishedAt": "2026-12-28T22:28:05Z",
@@ -1127,7 +1127,7 @@
             "name": "mantine-orb",
             "fullName": "gfazioli/mantine-orb",
             "url": "https://github.com/gfazioli/mantine-orb",
-            "stars": 1,
+            "stars": 2,
             "forks": 0,
             "topics": [
               "ai",
