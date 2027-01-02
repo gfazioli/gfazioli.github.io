@@ -1,6 +1,6 @@
 {
   "user": "gfazioli",
-  "fetchedAt": "2027-01-02T16:23:35.243Z",
+  "fetchedAt": "2027-01-02T16:46:01.547Z",
   "sectionCount": 9,
   "projectCount": 79,
   "sections": [
@@ -1225,11 +1225,11 @@
               "wheel-picker"
             ],
             "language": "TypeScript",
-            "pushedAt": "2027-01-02T16:16:02Z",
+            "pushedAt": "2027-01-02T16:44:37Z",
             "release": {
-              "tag": "4.0.0",
-              "publishedAt": "2027-01-02T16:14:53Z",
-              "url": "https://github.com/gfazioli/mantine-picker/releases/tag/4.0.0"
+              "tag": "4.0.1",
+              "publishedAt": "2027-01-02T16:42:23Z",
+              "url": "https://github.com/gfazioli/mantine-picker/releases/tag/4.0.1"
             },
             "ogImage": "/og/mantine-picker.webp",
             "defaultBranch": "master"
@@ -1712,11 +1712,11 @@
               "widgets"
             ],
             "language": "TypeScript",
-            "pushedAt": "2027-01-02T16:01:58Z",
+            "pushedAt": "2027-01-02T16:43:33Z",
             "release": {
-              "tag": "1.0.0",
-              "publishedAt": "2027-01-02T11:03:32Z",
-              "url": "https://github.com/gfazioli/mantine-widget-grid/releases/tag/1.0.0"
+              "tag": "1.0.1",
+              "publishedAt": "2027-01-02T16:43:15Z",
+              "url": "https://github.com/gfazioli/mantine-widget-grid/releases/tag/1.0.1"
             },
             "ogImage": "/og/mantine-widget-grid.webp",
             "defaultBranch": "master"
